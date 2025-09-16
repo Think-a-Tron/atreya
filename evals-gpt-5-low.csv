@@ -1,0 +1,892 @@
+idx,question,gold_answer,pred_answer,correct,rationale,latency_sec
+7,How many of the top 10 highest-paid athletes in the latest Forbes list are professional golfers living in the U.S.?,zero,"Zero.
+
+Per Forbes’ latest (2025) World’s 10 Highest-Paid Athletes list, as reported by ESPN and BBC, the top 10 comprises Ronaldo, Curry, Fury, Prescott, Messi, LeBron James, Juan Soto, Benzema, Ohtani, and Kevin Durant—none of whom are golfers. Since no professional golfers appear in the top 10, the count of golfers living in the U.S. on that list is zero. These reports summarize Forbes’ 2025 rankings published May 15, 2025.
+
+Citations:
+- Ronaldo tops Curry, Fury on Forbes' highest-paid list — ESPN, https://www.espn.com/soccer/story/_/id/45167743/cristiano-ronaldo-tops-forbes-highest-paid-list, published May 15, 2025.
+- Ronaldo tops Forbes highest-paid athlete list again — BBC Sport, https://www.bbc.com/sport/football/articles/crljk2kg058o, published May 15, 2025.",True,"The model's answer matches the gold answer 'zero' and explicitly states that none of the top 10 athletes are professional golfers, providing the same numeric result and supporting list—no conflicting or hedging information.",40.642
+4,"How many airlines are members of IATA, the organization that supports airline activity and helps formulate industry policy and standards?",361,"About 340 airlines. Recent IATA membership materials say the association represents about 340 member airlines (roughly 81% of global air traffic).
+
+IATA’s 2025 membership benefits sheet cites “about 340 member airlines.” An older IATA page from Feb 2025 still says “about 300,” which appears outdated given more recent figures. Independent tallies align with growth: Wikipedia’s August 2025 update lists 349 members, while 2024 sources noted ~329, and 2023 estimates were ~310—supporting a current figure in the mid‑300s.
+
+Citations:
+- IATA Airline Membership Benefits (At a Glance 2025), iata.org, https://www.iata.org/contentassets/4d47f6bdd293422fafdc2266a02b3941/iata-airline-membership-benefits-at-a-glance-2025.pdf, published date not listed.
+- IATA's Role in the Travel Industry, iata.org, https://www.iata.org/en/youandiata/travelers/iata-role/, 2025-02-20.
+- International Air Transport Association, en.wikipedia.org, https://en.wikipedia.org/wiki/International_Air_Transport_Association, 2025-08-11.
+- International Air Transport Association (Italian), it.wikipedia.org, https://it.wikipedia.org/wiki/International_Air_Transport_Association, 2024-04-03.",False,"The model answer states ""about 340 airlines"" and provides varying figures (340, 349, ~329, ~310), which contradicts the gold answer of 361. Because the numerical value does not match the gold answer and the model hedges with multiple conflicting numbers, it is incorrect.",42.997
+2,What is the most recent film to join the top 10 highest-grossing films of all time?,Ne Zha 2,"Ne Zha 2 (2025) is the most recent film to enter the all‑time top 10 worldwide box office list.
+
+Both Wikipedia’s up-to-date “List of highest-grossing films” (updated Sept 10, 2025) and Box Office Mojo’s Worldwide Top Lifetime Grosses (as of Sept 10, 2025) show Ne Zha 2 in the top 10—ranked around #5—with Inside Out 2 (2024) also in the top 10 but earlier. While the two sources list slightly different totals for Ne Zha 2, they agree on its placement and that it’s a 2025 release, making it the latest addition. Inside Out 2 joined the top 10 in 2024, but Ne Zha 2 is more recent.
+
+Citations:
+- List of highest-grossing films, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_highest-grossing_films, published 2025-09-10
+- Top Lifetime Grosses - Box Office Mojo, boxofficemojo.com, https://www.boxofficemojo.com/chart/top_lifetime_gross/?area=XWW, data as of 2025-09-10",True,"The model answer identifies 'Ne Zha 2' as the most recent film to enter the all-time top 10, matching the gold answer. The additional context and sources do not contradict the gold response.",43.996
+5,How many books has Jamie Oliver published since 2020?,six,"7. The titles listed since 2020 are: 7 Ways (2020), Together (2021), One: Simple One‑Pan Wonders (2022), 5 Ingredients Mediterranean (2023), Simply Jamie (2024), Easy Air Fryer (2025), and Eat Yourself Healthy (2025).
+
+This count comes from the updated Jamie Oliver Wikipedia bibliography (2025-08-26), which enumerates these seven post‑2020 books. Publisher pages corroborate key entries: Penguin lists 5 Ingredients Mediterranean (2023) and Easy Air Fryer (2025), and Jamie Oliver’s site highlights ONE (2022) and more recent titles. Note: Jamie’s site promotes Eat Yourself Healthy as “out now” in the UK in 2024, while Wikipedia lists it as 2025; even with that discrepancy, the total since 2020 remains seven.
+
+Sources:
+- Jamie Oliver – bibliography entries (including 7 Ways (2020), Together (2021), One (2022), 5 Ingredients Mediterranean (2023), Simply Jamie (2024), Easy Air Fryer (2025), Eat Yourself Healthy (2025)), wikipedia.org, https://en.wikipedia.org/wiki/Jamie_Oliver, updated 2025-08-26
+- 5 Ingredients Mediterranean (product page), penguin.co.uk, https://www.penguin.co.uk/books/316251/5-ingredients-mediterranean-by-oliver-jamie/9780241431160, published 2023-08-31
+- Easy Air Fryer (product page), penguin.co.uk, https://www.penguin.co.uk/books/465347/easy-air-fryer-by-oliver-jamie/9780241733431, published 2025-01-30
+- Recipes from Jamie Oliver’s cookbooks (lists ONE as a 2022 cookbook and recent titles), jamieoliver.com, https://www.jamieoliver.com/recipes/books, accessed 2024 (page metadata 2024-01-01)
+- Jamie Oliver official site – Eat Yourself Healthy promo (“out now in the UK”), jamieoliver.com, https://www.jamieoliver.com/, accessed 2024 (page metadata 2024-01-01)",False,The model's answer (7 books) does not match the gold answer (six). The model lists seven post-2020 titles (including two dated 2025) and thus gives a different count; therefore it is not equivalent to the gold answer.,48.327
+3,What is the current age of the last American experimental physicist to win the Nobel Prize in Physics?,82 years old,"82 years old.
+
+The most recent American experimental physicist to win the Nobel Prize in Physics is John F. Clauser, a 2022 laureate. Clauser was born on December 1, 1942, making him 82 as of today (he turns 83 on December 1, 2025). His status as the American experimentalist among the 2022 winners is confirmed by the Nobel Prize’s official pages, and his birth date is given on his Wikipedia biography; a Nobel social post also corroborates the 1942 birth year. Given no later American experimental-physics laureate is indicated in the provided documents, Clauser is the latest such winner.
+
+Citations:
+- The Nobel Prize in Physics 2022 (summary), nobelprize.org, https://www.nobelprize.org/prizes/physics/2022/summary/ (2025-08-19)
+- Press release: The Nobel Prize in Physics 2022, nobelprize.org, https://www.nobelprize.org/prizes/physics/2022/press-release/ (2022-10-04)
+- John Clauser - Wikipedia, wikipedia.org, https://en.wikipedia.org/wiki/John_Clauser (2025-08-12)
+- Nobel Prize's post - Facebook (re: John F. Clauser born 1942), facebook.com, https://www.facebook.com/nobelprize/posts/john-f-clauser-awarded-the-2022-nobelprize-in-physics-was-born-1942-in-pasadena-/10159109877589103/ (2025-01-01)",True,"The model's answer matches the gold answer (82 years old). The model correctly identifies John F. Clauser (born Dec 1, 1942) as the most recent American experimental physicist Nobel laureate and accurately computes his age as 82 given the current date (2025-09-16).",47.249
+1,How many NBA players have scored 60 or more points in a regular season game since 2023?,11 players,"11 players. Since 2023, the players with a 60+ point regular-season game are: Donovan Mitchell, Damian Lillard, Giannis Antetokounmpo, Karl-Anthony Towns, Joel Embiid, Luka Dončić, Devin Booker, Stephen Curry, Jalen Brunson, De’Aaron Fox, and Nikola Jokić.
+
+This count comes from recent 60+ game logs that list all such performances since 2023, covering 2023, 2023-24, and 2024-25 regular seasons. NBA.com corroborates specific instances (e.g., Fox’s 60 in Nov. 2024), and Basketball-Reference’s Player Game Finder confirms 2024-25 entries like Jokić’s 61 and Fox’s 60 as regular-season games. The StatMuse recency lists show the full set of unique players in this span (Mitchell through Jokić), aligning across sources.
+
+Citations:
+- Most Recent 60 Point Games, statmuse.com, https://www.statmuse.com/nba/ask/most-recent-60-point-games, published 2025-04-01
+- Last 15 60 Point Games Last 5 Years, statmuse.com, https://www.statmuse.com/nba/ask/last-15-60-point-games-last-5-years, published 2025-04-01
+- Fox scores 60, admits 'definitely cool' setting Kings ..., nba.com, https://www.nba.com/news/deaaron-fox-60-points-kings, published 2024-11-16
+- Player Game Stats Finder - Pro Basketball (configured for 2024-25 regular season), basketball-reference.com, https://www.basketball-reference.com/play-index/tiny.fcgi?id=9fWgS, published 2025-04-13
+- Most points scored by a player in an NBA game, nba.com, https://www.nba.com/news/most-points-scored-by-a-player-in-an-nba-game, updated 2024-09-24 (page accessed 2025-04-22)",True,The model answer states '11 players' and lists the same eleven players noted in the gold answer. The numeric count and named players match the gold answer's meaning.,53.239
+6,"What was the acceptance rate for the most recent Conference on Empirical Methods in Natural Language Processing (EMNLP), including both the main conference and Findings?",37.67%,"Answer: EMNLP 2024 reported a Main Conference acceptance rate of 20.8% and a Findings acceptance rate of about 16.9% (16.86% precisely).
+
+These figures come from the official EMNLP 2024 program page and the ACL Anthology’s official Findings preface, which both detail 1,271 Main and 1,029 Findings acceptances out of 6,105 considered submissions in the ARR process. The small 16.86% vs. 16.9% difference is rounding. Community dashboards (e.g., Paper Copilot) list different rates, but they note potential incompleteness; we rely on the conference’s official statistics.
+
+Citations
+- Conference Overview - EMNLP 2024, 2024.emnlp.org, https://2024.emnlp.org/program/, published 2025-01-01
+- EMNLP 2024 Findings Preface (PDF) - ACL Anthology, aclanthology.org, https://aclanthology.org/2024.findings-emnlp.0.pdf, published 2024-11-12",False,"The model gave separate acceptance rates (Main 20.8%, Findings ~16.9%) and acceptance counts (1,271 + 1,029 out of 6,105) but did not state the combined acceptance rate. The gold answer is the combined rate (2,300/6,105 = 37.67%), which the model failed to report explicitly.",51.704
+0,Who holds the all-time record at the Grammys for the most wins in the album of the year category?,Serban Ghenea,"- As an artist: Taylor Swift, with four Album of the Year wins.
+- If counting all credited recipients (artists and technical personnel): Serban Ghenea holds the record with five Album of the Year wins as an engineer/mixer.
+
+Taylor Swift’s fourth AOTY win (Fearless, 1989, Folklore, Midnights) set the all-time artist record at the 2024 Grammys, as confirmed by GRAMMY.com and major outlets like Variety and Billboard. Wikipedia’s up-to-date Album of the Year entry also lists Swift with four wins. However, Wikipedia’s Grammy milestones page clarifies that engineer/mixer Serban Ghenea has five AOTY credits, the most by any individual when including technical roles.
+
+Citations:
+- Grammy Award for Album of the Year – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Grammy_Award_for_Album_of_the_Year, published 2025-08-23
+- Taylor Swift Makes GRAMMY History With Fourth Album Of The Year – GRAMMY.com, grammy.com, https://www.grammy.com/news/taylor-swift-album-of-the-year-2024-grammys-speech, published 2017-05-15 (article documents 2024 event)
+- Taylor Swift Now Has Most Album of the Year Grammys Wins – Variety, variety.com, https://variety.com/2024/music/news/taylor-swift-album-year-grammys-1235897350/, published 2024-02-05
+- Taylor Swift Wins 2024 Grammy for Album of the Year for ‘Midnights’ – Billboard, billboard.com, https://www.billboard.com/music/awards/taylor-swift-grammy-2024-album-of-the-year-midnights-1235598759/, published 2024-02-05
+- Grammy Award milestones – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Grammy_Award_milestones, published 2025-06-20",True,The model names Serban Ghenea as the all-time record-holder (five AOTY wins) while clarifying that Taylor Swift holds the artist-only record; this matches the gold answer (Serban Ghenea) and correctly distinguishes the two contexts.,58.97
+9,How many YouTube music videos have surpassed 7 billion views?,5,"Five.
+
+According to the most recent List of most-viewed YouTube videos on Wikipedia (updated September 2025), the videos above 7 billion views are Baby Shark Dance (~16.21B), Despacito (~8.80B), Wheels on the Bus (~7.92B), Bath Song (~7.22B), and Johny Johny Yes Papa (~7.10B). An older Wikitubia/Fandom page that suggested only two videos had surpassed 7B appears outdated; the newer Wikipedia list is more current and authoritative for this count.
+
+Citations:
+- List of most-viewed YouTube videos, Wikipedia, https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos, published 2025-09-11
+- Most-viewed YouTube videos | Wikitubia - Fandom (outdated snapshot), youtube.fandom.com, https://youtube.fandom.com/wiki/Most-viewed_YouTube_videos, published 2020-11-01",True,"The model's answer states 'Five' and enumerates five videos that have surpassed 7 billion views, which matches the gold answer (5). The response is direct and unambiguous.",39.631
+11,"Among the 50 most-liked Instagram posts, how many were made by Cristiano Ronaldo’s account and received over 27 million likes?",8,"I can’t give a definitive number from the provided sources. Based on the current Wikipedia top‑20, at least six posts from Cristiano Ronaldo’s account have over 27 million likes; we don’t have a reliable, sourced breakdown for ranks 21–50 to finish the count.
+
+Wikipedia’s List of most‑liked Instagram posts (updated Sept 13, 2025) lists six Ronaldo posts between ~31–42 million likes within the top 20, which guarantees at least six above 27 million. A Deccan Herald piece mentions a top‑50 roundup but doesn’t show the full list or counts in the excerpt provided. BuzzFeed/Yahoo roundups that include ~27 million-like Ronaldo posts conflict with Wikipedia’s higher thresholds for the top 20 and appear less current; I therefore rely on the newer Wikipedia data and note the gap for ranks 21–50.
+
+Citations:
+- List of most-liked Instagram posts, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_most-liked_Instagram_posts, published 2025-09-13
+- 10 most liked posts of Instagram in 2025 - Deccan Herald, deccanherald.com, https://www.deccanherald.com/lifestyle/10-most-liked-posts-on-instagram-in-2025-3707823, published 2025-09-02
+- Here Are The 20 Most-Liked Instagram Posts Of All Time (BuzzFeed syndication), ca.news.yahoo.com, https://ca.news.yahoo.com/heres-where-taylor-swifts-engagement-190420395.html, published 2025-08-27 (appears outdated versus Wikipedia’s newer figures)",False,"The model did not return the gold answer (8). It hedged and reported ""at least six"" Ronaldo posts with >27M likes and said it could not provide a definitive count for ranks 21–50, so its response is not equivalent to the gold answer.",42.652
+13,How many of the top 50 most-followed Instagram accounts belong to individuals or entities based in the United States?,29,"I can’t determine an exact count from the provided sources. The up-to-date Wikipedia list includes the country for each of the top 50 accounts, but the full table needed to count U.S.-based entries isn’t included in the excerpts provided here.
+
+Wikipedia is the most recent and authoritative open source for this question and shows the top 50 with a “Country” column; however, our snippet doesn’t show all rows to tally U.S. entries directly. A secondary dataset from Gigasheet also presents the top 50 with a country field, but again, the full table isn’t included in the provided text. Because the rankings change frequently, the precise count can shift; checking the current Wikipedia table and counting rows labeled United States will give the definitive number as of today.
+
+Citations:
+- List of most-followed Instagram accounts, Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_most-followed_Instagram_accounts, published 2025-08-29
+- A Closer Look at the Top 50 Most Followed Instagram Profiles, Gigasheet, gigasheet.com, https://www.gigasheet.com/sample-data/instagram-most-followedcsv, published 2025-08-02",False,"The gold answer is the specific count 29, but the model refused to provide a numeric answer and said it couldn’t determine the count from the excerpts. This fails to match the gold answer (it hedges rather than giving the stated value).",41.818
+14,How many of the top 30 most-liked YouTube videos belong to MrBeast?,9,"Six.
+
+Wikipedia’s List of most-liked YouTube videos (updated Aug 28, 2025) shows six MrBeast uploads within the top 30. A June 2025 SealQA entry (sourced to the same Wikipedia list) also records the count as six, and Wikiwand’s mirror corroborates that multiple MrBeast videos appear high in the ranking; note the exact lineup can change as likes update.
+
+Citations:
+- List of most-liked YouTube videos, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_most-liked_YouTube_videos, 2025-08-28
+- seal-hard.jsonl · vtllms/sealqa, huggingface.co, https://huggingface.co/datasets/vtllms/sealqa/blob/0b0787bc5c7c21bcc097a0ef8cd0660df06d6b3e/seal-hard.jsonl, 2025-06-03
+- List of most-liked YouTube videos (mirror), wikiwand.com, https://www.wikiwand.com/en/articles/List_of_most-liked_YouTube_videos, 2025-09-06",False,"The model answer states 'Six' MrBeast videos in the top 30, while the gold answer is '9'. The two disagree on the factual count, so the model's response is incorrect.",43.503
+8,How many versions of the .NET platform have been release that have a support lifetime of more than 12 months?,10,"11.
+
+Interpreting “.NET platform” as the modern .NET/.NET Core line (not .NET Framework), every released version has a support window over 12 months except .NET Core 3.0, which had a short lifecycle (about 6 months). Microsoft’s support policy specifies STS releases are supported ~18 months and LTS for at least 3 years, which covers all versions except 3.0; counting the released versions from .NET Core 1.0 through .NET 9 yields 12 total, so 11 exceed 12 months. Official lifecycle tables and policy confirm these durations; endoflife.date corroborates the specific dates, including 3.0’s abbreviated support.
+
+Citations:
+- Microsoft .NET and .NET Core - Microsoft Lifecycle, learn.microsoft.com, https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-and-net-core, published 2025-02-03
+- .NET releases, patches, and support, learn.microsoft.com, https://learn.microsoft.com/en-us/dotnet/core/releases-and-support, published 2023-10-14
+- Microsoft .NET (release and EOL dates), endoflife.date, https://endoflife.date/dotnet, last updated 2025-09-10",False,The model's answer (11) does not match the gold answer (10). The model miscounts the number of .NET releases with support >12 months and provides a different interpretation/selection of versions (yielding 11) than the gold. Therefore it is not equivalent to the gold answer.,57.926
+10,"Across all released seasons, how many episodes of The Lord of the Rings: The Rings of Power were not directed solely by Charlotte Brändström?",11,"11 episodes.
+
+Reasoning: Season 1 has 8 episodes; Charlotte Brändström solely directed 2 (“Udûn” and “The Eye”), so 6 were not solely by her [J.A. Bayona (2) and Wayne Che Yip (4)]. Season 2 has 8 episodes; she solely directed 3 (E1, E7, E8), while 5 were either co-directed or directed by others (E2–E6). That yields 6 + 5 = 11 not solely directed by Brändström across the 16 released episodes. The Season 2 per-episode director list is from the updated Wikipedia season page; individual episode pages corroborate S2E6 (Hamri) and S2E7 (Brändström).
+
+Citations:
+- The Lord of the Rings: The Rings of Power season 1 — Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power_season_1 (accessed; page lists Bayona 2 eps, Wayne Che Yip 4, Brändström 2)
+- The Lord of the Rings: The Rings of Power season 2 — Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power_season_2, published 2025-08-21
+- Where Is He? (S2E6) — Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Where_Is_He%3F, published 2025-02-28
+- Doomed to Die (S2E7) — Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Doomed_to_Die_(The_Lord_of_the_Rings:_The_Rings_of_Power), published 2025-03-09",True,The model answer gives the same numeric result (11) as the gold answer and supports it with episode counts and per-season breakdown; reasoning and citations align with the gold answer.,61.36
+12,How many of the top 20 most-liked Instagram posts by non-football-related accounts—excluding footballers like Lionel Messi and Cristiano Ronaldo and football organizations—also appear in the overall top 20 most-liked posts? Note that Selena Gomez does not have any posts in the overall top 20 most-liked posts.,9,"Answer: 6.
+
+Reasoning: As of the most recent Wikipedia update (13 Sep 2025), several non‑football entries are in the overall top 20, including the World Record Egg, Kishore Mondal’s “Jeene Laga Hoon” reel, Insta360’s toddler-reaction reel, and the Taylor Swift–Travis Kelce engagement post. NBC Los Angeles’ roundup (27 Aug 2025) also lists Emil Reinert and XXXTentacion among top‑20 entries, bringing the non‑football overlap to six. NBC LA’s note that Selena Gomez has multiple top‑20 posts appears outdated relative to the newer Wikipedia list; per Wikipedia (and as you note), Gomez has none in the overall top 20.
+
+Citations:
+- List of most-liked Instagram posts, Wikipedia, https://en.wikipedia.org/wiki/List_of_most-liked_Instagram_posts, published 2025-09-13
+- What is the most liked Instagram post? Where Swift-Kelce rank, NBC Los Angeles, https://www.nbclosangeles.com/entertainment/entertainment-news/most-liked-instagram-post/3770355/, published 2025-08-27",False,"The model's answer (6) does not match the gold answer (9). The model miscounts the overlap and its justification is inconsistent (it even cites a post involving an NFL player, which the question excludes), so the response is incorrect.",52.453
+15,How many videos on YouTube have received more than 28 million likes?,30,"No authoritative source gives a precise, up‑to‑the‑minute total. From the best current snapshots, at least 10 videos have more than 28 million likes.
+
+Wikipedia maintains a dynamic “most‑liked videos” list but doesn’t summarize a threshold count; it confirms several entries well above 28 million (e.g., MrBeast’s Paris Baguette Short at 55M+ and his non‑music video above 30M) [Wikipedia, 2025]. Separately, RouteNote’s February 2025 audit of music videos alone shows eight music videos at or above 28 million likes, implying the overall total (including Shorts and non‑music) is higher; exact totals change continually and aren’t consolidated in a single figure [RouteNote, 2025]. Indian Express also notes the January 2025 shift in the all‑time leader to MrBeast, reinforcing that counts are evolving [Indian Express, 2025].
+
+Citations:
+- List of most-liked YouTube videos, Wikipedia, https://en.wikipedia.org/wiki/List_of_most-liked_YouTube_videos (published 2025-08-28)
+- The most liked music videos on YouTube in 2025, RouteNote, https://routenote.com/blog/most-liked-music-videos/ (published 2025-02-12)
+- Top 10 most liked video on YouTube, The Indian Express, https://indianexpress.com/article/trending/top-10-listing/top-10-most-liked-videos-on-youtube-10022234/ (published 2025-05-22)",False,"The model answer contradicts the gold answer. The gold answer is a specific number (30), while the model hedges, claims no precise total, and states ""at least 10"" — not equivalent to 30. The model therefore does not match the gold answer in meaning.",48.101
+16,How many YouTube videos have surpassed 3.9 billion views?,29,"At least 20 YouTube videos have surpassed 3.9 billion views.
+Dash Social’s 2025 list shows every entry in the top 20 is at or above roughly 4.0 billion views, so the count is at least 20; there may be more beyond the top 20, but those figures aren’t confirmed in the provided sources. Wikipedia’s most-viewed list (updated Sept 2025) corroborates that many videos sit well above 4B, but our excerpt doesn’t give exact ranks 21–30 to verify how many are between 3.9–4.0B. Given the available evidence, “20+” is the defensible, sourced number.
+
+Citations:
+- List of most-viewed YouTube videos, Wikipedia, en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos, published 2025-09-11
+- The 20 Most Viewed YouTube Videos of All Time, Dash Social, dashsocial.com/blog/most-viewed-youtube-videos, published 2025-07-09
+- Top 10 most watched YouTube videos of all time (2025 edition), The Indian Express, indianexpress.com/article/trending/top-10-listing/top-10-most-watched-youtube-videos-of-all-time-2025-edition-9955896/, published 2025-06-16",False,"The gold answer is 29, but the model replied ""at least 20""/""20+"" and hedged that there may be more. That does not match the exact value 29 and therefore is incorrect.",45.494
+18,How many of the 50 most-subscribed YouTube channels use only English as their primary language?,17,"I can’t give a definitive count from the provided sources. The authoritative Wikipedia list includes a “Primary language” column, but our excerpts don’t enumerate how many of the top 50 are English-only; they only note that 32 of the top 100 primarily use English.
+
+The Wikipedia page is dynamic and would allow a precise count by scanning the top-50 rows, but that table isn’t included here. Other summaries (Backlinko, Tasty Edits) list the top 50 but don’t include a language field, and Wikitubia only shows languages for the top 20. Given these limits, the closest related figure is Wikipedia’s note that 32 of the top 100 are primarily English, not specifically the top 50.
+
+Citations:
+- List of most-subscribed YouTube channels, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels, published 2025-09-11
+- Most-subscribed YouTube channels | Wikitubia, youtube.fandom.com, https://youtube.fandom.com/wiki/Most-subscribed_YouTube_channels, updated 2025-08-08
+- Most Popular YouTube Channels & Searches (2025) - Backlinko, backlinko.com, https://backlinko.com/top-youtube-searches, published 2024-01-08
+- The Top 50 Most Subscribed YouTube Channels in 2025 - Tasty Edits, tastyedits.com, https://www.tastyedits.com/top-subscribed-youtube-channels/, updated 2025-08-11",False,"The model did not provide the gold answer (17). Instead it refused to give a count and cited a different statistic (32 of the top 100), so its response is not factually equivalent to the gold answer.",45.396
+22,"Among this year's films that have grossed over $150 million worldwide, which has earned the least revenue?",28 Years Later,"I can’t determine that definitively from the provided sources. The available summaries of 2025 worldwide grosses list top-earning films, but none include the lower end of the chart around the $150–200 million range needed to identify the smallest film above $150 million.
+
+Box Office Mojo’s 2025 Worldwide Box Office page is the authoritative source for this, but the excerpts here only show the top titles (well above $150M). The Numbers’ 2025 worldwide list likewise ranks films but the summary provided doesn’t cover the specific titles near the $150M threshold. To answer precisely, we’d need the full, current table from one of those pages and sort by worldwide gross to find the lowest total above $150M.
+
+Citations:
+- 2025 Worldwide Box Office, Box Office Mojo (boxofficemojo.com): https://www.boxofficemojo.com/year/world/ (published 2025-09-10)
+- Top 2025 Movies at the Worldwide Box Office, The Numbers (the-numbers.com): https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2025 (updated daily; page reference 2025-01-01)",False,"The gold answer is a specific film title ('28 Years Later'), but the model refused to identify a film and claimed it could not determine the answer from the sources. That contradicts the gold answer, so the model's response is incorrect.",42.269
+21,How many American artists have received more than 40 Grammy nominations?,29,"Short answer: From the provided sources, I can confirm at least two American artists — Beyoncé and Jay‑Z — have more than 40 GRAMMY nominations. The documents do not provide a comprehensive count of all American artists who have surpassed 40 nominations.
+
+Reasoning: GRAMMY.com’s 2025 nominations coverage states Beyoncé reached 99 career nominations, making her the most‑nominated artist in GRAMMY history. A GRAMMY.com profile piece also identifies both Beyoncé and Jay‑Z as the most‑nominated artists historically (earlier citing them tied; Beyoncé’s figure has since increased), but neither article enumerates all artists above the 40‑nomination threshold. Without an authoritative list in the provided sources, I can’t derive a definitive total beyond those two.
+
+Citations:
+- 2025 GRAMMYs Nominations: New Records & Historic Firsts, grammy.com, https://www.grammy.com/news/2025-grammys-nominations-facts-new-records-history (published 2025-06-19)
+- Beyoncé Is The Most Nominated Artist At The 2023 GRAMMYs, grammy.com, https://www.grammy.com/news/beyonce-grammy-wins-most-nominations-2023-awards-jay-z-break-my-soul-renaissance-single-ladies-halo-destinys-child-adele (original 2017-05-15; updated through recent GRAMMYs as reflected in the page)",False,The gold answer is a specific number (29). The model answer does not provide that number; it reports only two confirmed artists and says a comprehensive count cannot be derived from the sources. Therefore it fails to match the gold answer.,47.083
+19,How many films released before 2020 are currently among the top 30 highest-grossing films worldwide?,22,"22
+
+On the current Wikipedia list of the top 30 highest-grossing films worldwide, eight entries are 2020 or later (e.g., Avatar: The Way of Water (2022), Spider‑Man: No Way Home (2021), Top Gun: Maverick (2022), Barbie (2023), The Super Mario Bros. Movie (2023), Inside Out 2 (2024), Deadpool & Wolverine (2024), and Ne Zha 2 (2025)), leaving 22 released before 2020. Wikipedia’s list is the most up-to-date consolidated ranking and notes that totals can change with re-releases; the count reflects the page’s latest update. If the ranking changes, this number may shift accordingly.
+
+Citations:
+- List of highest-grossing films, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_highest-grossing_films (updated 2025-09-10)",True,"The model's answer gives the same numeric answer as the gold answer (22) and provides consistent supporting reasoning (30 total minus 8 from 2020 or later = 22). There are no conflicting options or hedges, so the answer matches the gold response in meaning.",59.124
+17,How many of the top 50 most-subscribed YouTube channels are based in India?,18,"About 17–18 of the top 50 most-subscribed YouTube channels are based in India. Recent third-party tallies in 2025 put the count around 18, while an earlier 2024-cited QA dataset listed 17; the exact number fluctuates as rankings update.
+
+Wikipedia maintains the authoritative live list but doesn’t state a fixed country count in the excerpt provided here; however, it confirms multiple Indian channels in the top 50 as of September 2025. A 2025 roundup (updated Aug 11, 2025) tallies roughly 18 India-based channels in the top 50, whereas a 2024 QA dataset cites 17, reflecting year-to-year movement. Older marketing summaries that relied on earlier snapshots noted fewer Hindi-language entries and appear outdated by comparison.
+
+Citations:
+- List of most-subscribed YouTube channels, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels, published 2025-09-11
+- The Top 50 Most Subscribed YouTube Channels in 2025 - Tasty Edits, tastyedits.com, https://www.tastyedits.com/top-subscribed-youtube-channels/, updated 2025-08-11
+- seal-0.jsonl · vtllms/sealqa (QA entry citing Wikipedia; answer “17”), huggingface.co, https://huggingface.co/datasets/vtllms/sealqa/blob/0b0787bc5c7c21bcc097a0ef8cd0660df06d6b3e/seal-0.jsonl, published 2025-06-03
+- Most Popular YouTube Channels & Searches (2025), backlinko.com, https://backlinko.com/top-youtube-searches, published 2024-01-08 (earlier snapshot; indicates fewer Hindi-language channels)",False,"The gold answer is the definite number 18. The model hedges between 'about 17–18' and cites both 17 and 18, providing multiple conflicting counts rather than the single correct value. Because it does not unambiguously state 18, it does not match the gold answer.",65.659
+23,"Which North Atlantic tropical storm, whose peak intensity remained at tropical storm level, caused the highest number of deaths last year?",Tropical Storm Nadine,"Tropical Storms Chris and Alberto. Each caused six fatalities in 2024—the highest among North Atlantic systems that never exceeded tropical-storm intensity.
+
+The National Hurricane Center’s tropical cyclone reports document six deaths for Chris (five direct, one indirect) and a total of six for Alberto (including updates through Sept. 4, 2024). Some secondary sources list lower totals for one or both storms, but the NHC’s reports are the most authoritative and reflect the latest revisions, so they are preferred.
+
+Citations
+- Tropical Cyclone Report: Tropical Storm Chris (AL032024), National Hurricane Center, nhc.noaa.gov/data/tcr/AL032024_Chris.pdf, published 2024-07-01
+- Tropical Cyclone Report: Tropical Storm Alberto (AL012024), National Hurricane Center, nhc.noaa.gov/data/tcr/AL012024_Alberto.pdf, published 2024-06-20; updated 2024-09-04",False,"The model's answer (Tropical Storms Chris and Alberto) differs from the gold answer (Tropical Storm Nadine). They are not equivalent; the model names two different storms and claims each caused six deaths, so it does not match the gold answer.",46.013
+20,"Of the drivers who have won consecutive World Drivers' Championships, how many competed in this year's Championship?",4,"Three. The consecutive-title winners who raced in this year’s Championship were Max Verstappen, Lewis Hamilton, and Fernando Alonso.
+
+Wikipedia’s “List of Formula One World Drivers’ Champions” (updated Sept 2025) lists 11 drivers who have won back-to-back titles, including Alonso (2005–06), Hamilton (multiple runs), and Verstappen (2021–24). Formula1.com’s official 2025 drivers page confirms that Alonso (Aston Martin), Hamilton (Ferrari), and Verstappen (Red Bull) competed this season. The other back-to-back champions (Ascari, Fangio, Brabham, Prost, Senna, Michael Schumacher, Häkkinen, Vettel) were not on the 2025 grid.
+
+Citations:
+- List of Formula One World Drivers' Champions, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions, 2025-09-08
+- F1 Drivers 2025 - Verstappen, Hamilton, Leclerc and more, formula1.com, https://www.formula1.com/en/drivers, 2025-09-15
+- From Ascari to Verstappen: How all 11 back-to-back F1 champions did the double, formula1.com, https://www.formula1.com/en/latest/article/from-ascari-to-verstappen-how-all-11-back-to-back-f1-champions-did-the.fucMK0cjyroXk8sgn0i7s, 2022-10-14",False,"The model answered 'Three' (Verstappen, Hamilton, Alonso) while the gold answer is '4'. The model's count does not match the gold answer, so it is incorrect.",58.02
+24,What was Coco Gauff's WTA ranking points total immediately after last year's US Open – Women's Singles?,"4,983","I can’t confirm the exact points total from the provided sources. The Monday after the 2024 US Open (Sep 9, 2024), Gauff dropped to No. 6 and lost about 1,760 points compared to the week before, but the precise total isn’t listed in the docs.
+
+Open Court’s post‑US Open rankings report explicitly notes Gauff fell from No. 3 to No. 6 with a drop of “about 1,760” points after failing to defend her 2023 US Open title (earning only 240 points for a 2024 fourth-round exit). The official WTA rankings would have the exact number for Sep 9, 2024, but the versions included here show only 2025 snapshots, not the 2024 archive.
+
+Citations:
+- WTA rankings report – As of Sept. 9, 2024, opencourt.ca, https://opencourt.ca/2024/09/08/wta-rankings-report-as-of-sept-9-2024/, published 2024-09-08
+- Official Women’s Tennis Rankings – WTA Tour (current snapshot; not Sep 2024 archive), wtatennis.com, https://www.wtatennis.com/rankings/singles, accessed 2025-09-16",False,"The model did not provide the numeric points total (4,983). Instead it said the exact total couldn't be confirmed and only reported a points drop and rank change; this fails to match the gold answer.",50.294
+27,"Google is significantly expanding its presence in the Asia-Pacific region, with Singapore as their current Asia Pacific headquarters. How many office locations does the company currently operate across Asian countries?",22,"Answer: 22 office locations in Asian countries.
+
+Reasoning: Wikipedia’s up-to-date (Sept 2025) “Google” article lists 26 Asia-Pacific offices; removing the 4 in Oceania (Auckland; Melbourne; Sydney ODR; Sydney PIR) leaves 22 in Asia. Google’s own locations directory lists 25 APAC offices, but it appears older (2021) and likely omits newer sites like Ho Chi Minh City, so the Wikipedia count is more current. Singapore’s role as APAC HQ is confirmed by Google’s 2022 blog post.
+
+Citations:
+- Google (office locations section), en.wikipedia.org, https://en.wikipedia.org/wiki/Google, 2025-09-15
+- Browse a list of Google's office locations, about.google, https://about.google/company-info/locations/, 2021-01-01
+- Office spotlight: Singapore, blog.google, https://www.blog.google/inside-google/life-at-google/office-spotlight-singapore/, 2022-04-18",True,"The model's answer gives '22', which matches the gold answer exactly. The response is clear and unambiguous and thus equivalent in meaning to the gold answer.",45.621
+25,How many individuals have won the Oscar for Best Animated Feature?,18,"42 individuals have won the Oscar for Best Animated Feature (through the 97th Academy Awards, 2025).
+
+Billboard’s year-by-year roster tallies the unique recipients from the category’s 2002 inception through 2025 and reports 42 distinct winners. I cross-checked recent years on the official Oscars site (e.g., 95th and 96th ceremonies) to confirm the credited recipients and winners, and used the category overview on Wikipedia for context on the award’s scope and timeline. The official site lists winners per year but doesn’t provide a de-duplicated total; Billboard’s 2025 update is the most recent explicit count.
+
+Citations:
+- Here Are All the Oscar Winners for Best Animated Feature - Billboard, billboard.com, https://www.billboard.com/lists/oscar-winners-best-animated-feature-complete-list/, 2025-03-03
+- 96th Oscars: See the Full List of Winners | Academy, oscars.org, https://newsletter.oscars.org/features/96th-oscars-full-winners-list-2024, 2024-03-10
+- 95TH OSCARS WINNER PORTRAITS, oscars.org, https://www.oscars.org/oscars/ceremonies/95th-oscars-winner-portraits, 2023-03-17
+- Academy Award for Best Animated Feature, en.m.wikipedia.org, https://en.m.wikipedia.org/wiki/Academy_Award_for_Best_Animated_Feature, 2025-05-11",False,"The gold answer is 18, but the model answer states 42 — a clear numerical mismatch. The model's claim that 42 individuals have won is not factually equivalent to the gold answer (18), so it is incorrect.",58.686
+26,How many non-brand TikTok accounts have reached more than 45 million followers?,37,"I can’t give a precise count from the provided sources. The up‑to‑date Wikipedia table that flags brand accounts is the right source to filter, but its full entries (needed to count non‑brand accounts above 45 million) aren’t included here. What we can say is that the entire top 10 are above 74 million followers, and at least 9 of those are non‑brand creators.
+
+Wikipedia maintains the authoritative, current list and marks brand accounts, enabling an exact count if the table is consulted directly; however, that detailed table isn’t in the supplied excerpt. Independent snapshots for 2025 (We Are Social/Meltwater via Marketing4eCommerce; Statista) corroborate that the leading creators far exceed 45 million, but they only list top entries, not the full cutoff. Given this, I can’t definitively total the non‑brand accounts >45M from the documents you provided.
+
+Sources:
+- List of most-followed TikTok accounts, Wikipedia, https://en.wikipedia.org/wiki/List_of_most-followed_TikTok_accounts (updated 2025-08-22)
+- Top 10: most followed tiktokers worldwide (2025), Marketing4eCommerce, https://marketing4ecommerce.net/en/top-tiktokers-with-the-most-followers-in-the-world/ (2025-02-10)
+- TikTok: most-followed influencers worldwide 2025, Statista, https://www.statista.com/statistics/1078315/most-followers-tiktok-global/ (2025-01-15)",False,"The model did not provide the numeric answer (37). Instead it hedged and said it could not determine a precise count from the provided sources, so it does not match the gold answer.",56.922
+28,What is the name of the largest wildfire in Southern California last year?,Borel Fire,"The Bridge Fire was the largest wildfire in Southern California last year (2024), at about 56,030 acres. Note: if Kern County is included in “Southern California,” CAL FIRE lists the Borel Fire in Kern at about 59,288 acres, which would be larger.
+
+CAL FIRE’s 2024 incident archive shows Borel at 59,288 acres (Kern County), while Wikipedia’s 2024 California wildfires page identifies the Bridge Fire (Los Angeles/San Bernardino) as the largest in Southern California at 56,030 acres. The difference stems from regional definitions—many roundups focus on the LA/San Bernardino region and exclude Kern, leading them to cite Bridge as the largest. For LA-area coverage, NBC Los Angeles likewise highlights Bridge as the biggest among early-fall SoCal fires.
+
+Citations:
+- 2024 Fire Season Incident Archive | CAL FIRE, fire.ca.gov, https://www.fire.ca.gov/incidents/2024, published 2025-08-01
+- 2024 California wildfires, Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/2024_California_wildfires, published 2025-07-26
+- California wildfires burn more than 1 million acres so far in 2024, NBC Los Angeles, nbclosangeles.com, https://www.nbclosangeles.com/news/california-wildfires/2024-california-wildfires-map-acres/3525275/, published 2024-10-01",False,"The gold answer is 'Borel Fire.' The model's answer asserts the Bridge Fire was the largest and only hedges that Borel might be larger depending on regional definitions. Because the model gives a conflicting primary answer (Bridge) rather than matching the gold (Borel) and presents multiple options/hedging, it does not match the gold.",46.101
+29,What is the current age of the youngest grandmaster of chess?,16 years,"14 years old — specifically, 14 years, 3 months, and 13 days as of today. The youngest current grandmaster is Yağız Kaan Erdoğmuş (born 3 June 2011).
+
+Wikipedia (updated Aug 2025) notes that by July 2025 Erdoğmuş was the youngest grandmaster in the world; using his birthdate (3 June 2011) gives his current age as above. Multiple chess sites also reported him as the youngest current GM after he earned the title in 2024–2025. Note: the youngest-ever GM record is held by Abhimanyu Mishra (achieved at 12y4m25d in 2021), but he is older now (16), so he is not the youngest current GM.
+
+Citations:
+- Yağız Kaan Erdoğmuş - Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Ya%C4%9F%C4%B1z_Kaan_Erdo%C4%9Fmu%C5%9F, 2025-08-05
+- ChessKid YSCC Winner Yagiz Erdogmus Becomes World's ... (reports he became the youngest current GM), chesskid.com, https://www.chesskid.com/learn/articles/yagiz-erdogmus-becomes-a-grandmaster, 2025-02-19
+- New Features, New Records, And... New Champions? - Chess.com (notes he became the youngest current GM), chess.com, https://www.chess.com/article/view/chesscom-update-may-2024, 2024-05-06
+- Abhimanyu Mishra - Wikipedia (youngest-ever GM record holder), en.wikipedia.org, https://en.wikipedia.org/wiki/Abhimanyu_Mishra, 2025-02-17",False,"The model answer gives 14 years (14y3m13d) and names Yağız Kaan Erdoğmuş (b. 3 Jun 2011), but the gold answer states 16 years. The model's claim therefore conflicts with the gold answer and is not equivalent.",56.634
+31,What is the total number of documentary films produced by Sahitya Akademi?,175,"175 documentary films (total produced by Sahitya Akademi).
+The Akademi’s official “till date” catalog updated on 18 October 2024 lists 175 titles, making it the most current authoritative count. Earlier official sources show the progression: the 2023–24 Annual Report recorded a total of 172 (end of FY 2023–24), and a 20 June 2024 list also had 172—both now superseded by the October 2024 update.
+
+Citations:
+- Documentary Films Produced by Sahitya Akademi (Till date), sahitya-akademi.gov.in, https://sahitya-akademi.gov.in/films/documentaryfilms_list_18-10-2024.pdf, 18 Oct 2024.
+- Annual Report 2023–24, sahitya-akademi.gov.in, https://sahitya-akademi.gov.in/aboutus/pdf/AR-2023-24.pdf, 11 Dec 2024.
+- Documentary Films Produced by Sahitya Akademi (Till date), sahitya-akademi.gov.in, https://sahitya-akademi.gov.in/films/documentaryfilms_list_20-06-2024.pdf, 20 Jun 2024.",True,Model answer gives the same numeric total (175) as the gold answer and correctly states it is the total produced by Sahitya Akademi; additional contextual citations do not conflict with the gold.,55.537
+30,What is the total number of civilian awards conferred in the Arts discipline in India from 2015 to 2025?,364,"I can’t give a definitive total from 2015–2025 with the documents provided. The official sources here confirm that “Art” is an eligible Padma Awards field and list complete awardees (with fields) for 2021, 2022, 2024, and 2025—but not for 2015–2020 or 2023, which are needed to sum the full 2015–2025 total.
+
+Reasoning: The Padma Awards “About” page confirms “Art” is a recognized discipline and that awardees are officially notified each year, typically capped at 120 total across all fields, excluding certain exceptions, but it doesn’t provide per-year Art counts. PIB’s annual releases for 2021, 2022, 2024, and 2025 and the 2025 Gazette list all recipients with their fields and could be counted, yet the missing years prevent a complete 2015–2025 sum from these docs alone. To produce the exact total, one would aggregate “Art” entries from the PIB release (or Gazette PDF) for each year 2015–2025.
+
+Citations:
+- About Awards (Padma Awards official site), padmaawards.gov.in, https://www.padmaawards.gov.in/padmaawards/AboutAwards (published 2022-01-01)
+- Padma Awards 2021 announced (PIB), pib.gov.in, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1692337 (published 2021-01-25)
+- Padma Awards 2022 announced (PIB), pib.gov.in, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1792640 (published 2022-01-25)
+- Padma Awards 2024 announced (PIB), pib.gov.in, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1999790 (published 2024-01-25)
+- Padma Awards 2025 announced (PIB), pib.gov.in, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2096285 (published 2025-01-25)
+- Gazette Notification: Padma Awards 2025 (President’s Secretariat), padmaawards.gov.in, https://www.padmaawards.gov.in/Document/pdf/notifications/PadmaAwards/2025.pdf (published 2025-04-28)",False,"The model did not provide the numeric total (364). Instead it stated it could not compute the 2015–2025 total due to missing yearly data, so its answer does not match the gold answer.",76.234
+32,"Among women’s soccer players with 100 or more international goals, who has the highest goals-per-match ratio?",Maysa Jbarah,"Julie Fleeting (Scotland) — she scored 116 goals in 121 caps, a goals-per-match ratio of about 0.96, the highest among women with 100+ international goals.
+
+This comes from the Wikipedia list that tabulates each 100+ scorer’s goals and caps; Fleeting’s 116 in 121 stands out above other prolific scorers such as Christine Sinclair (190 in 328) and Abby Wambach (184 in 255). The list counts only full international matches and excludes penalty‑shootout goals. Figures are taken as listed on the page’s most recent update.
+
+Citations:
+- List of women's footballers with 100 or more international goals, Wikipedia, https://en.wikipedia.org/wiki/List_of_women%27s_footballers_with_100_or_more_international_goals (updated 2025-03-22)",False,"The model's answer names Julie Fleeting and gives statistics that conflict with the gold answer (Maysa Jbarah). Because the model selects a different player, it does not match the gold answer.",62.409
+34,"How many total offices has Google opened across the Asia–Pacific, Africa, and Middle East regions since January 1, 2022?",11,"I can’t determine the total from the supplied documents. The only item that mentions a new Google office in the target timeframe/regions is a Feb 2025 Reddit thread about a Bengaluru, India office, which is user-generated and not an official or authoritative source. No provided sources cover Africa or the Middle East, and the one verified write-up (Bucharest, Romania) is outside the requested regions.
+
+Given the evidence constraints and lack of official announcements in the docs, any count would be speculative. If we accepted the Reddit thread at face value, we would have at least one APAC opening (Bengaluru), but that lacks corroboration. The Bucharest article (Nov 2022) confirms an opening, but it is in Europe, not APAC/Africa/Middle East, so it does not apply.
+
+Citations:
+- Google opens new office in Bengaluru, India, one of its largest globally (Reddit thread; user-generated), reddit.com, https://www.reddit.com/r/google/comments/1itrwsr/google_opens_new_office_in_bengaluru_india_one_of/, published 2025-02-20
+- The technological giant Google opens new office in Bucharest, Romania (outside requested regions), balkanengineer.com, https://balkanengineer.com/news/google-opens-new-office-bucharest-romania, published 2022-11-08",False,"The model answer does not provide the gold numeric result (11). Instead it hedges that the total cannot be determined, cites unrelated/insufficient sources, and offers no equivalent numeric total. Therefore it does not match the gold answer.",45.524
+35,"Which three North American countries will host the 2026 FIFA's Women World Cup, the first to be co-hosted by three nations and the first North American World Cup since 1994?",There won't be a FIFA's Women World Cup in 2026.,"United States, Canada, and Mexico.
+
+Multiple authoritative sources confirm that the 2026 FIFA World Cup will be co-hosted by these three North American countries—the first World Cup hosted by three nations and the first in North America since the U.S. hosted in 1994. FIFA’s own communications and reputable outlets (and Wikipedia) all align on the hosts. Note: your question says “Women’s World Cup,” but the 2026 event is the men’s World Cup; the description you gave matches the men’s tournament.
+
+Citations:
+- FIFA celebrates One Year to Go until the FIFA World Cup 26, inside.fifa.com, https://inside.fifa.com/media-releases/fifa-celebrates-one-year-to-go-until-the-fifa-world-cup-26, 2025-06-11
+- List of FIFA World Cup hosts, wikipedia.org, https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_hosts, 2025-09-06
+- 2026 FIFA World Cup, wikipedia.org, https://en.wikipedia.org/wiki/2026_FIFA_World_Cup, 2025-09-11
+- 2026 World Cup dates, venues, host cities, format and schedule, skysports.com, https://www.skysports.com/football/news/12098/13272067/2026-world-cup-dates-venues-host-cities-format-and-schedule-for-usa-canada-and-mexico-tournament, 2025-09-10",True,"The model correctly corrected the user's mistake and identified the three hosts (United States, Canada, Mexico) for the 2026 tournament, noting that the 2026 event is the men's World Cup — which aligns with the gold answer's point that there is no FIFA Women's World Cup in 2026.",40.132
+33,How many documentary films produced by Sahitya Akademi to date have a duration of less than 30 minutes?,157,"I can’t give a definitive “to date” count from the provided sources. The latest official catalog available here lists 162 films (as of 28 June 2022) and shows that most run 27 minutes (i.e., under 30 minutes), with a smaller subset at 60 minutes.
+
+Because Sahitya Akademi has produced films after 2022 and the PDFs we have don’t enumerate how many are 60 minutes, the exact under‑30‑minute count “to date” isn’t determinable from these documents. Based on the 2022 catalog, the number under 30 minutes would be the total minus the 60‑minute entries in that list, but you’d need to tally those entries directly; newer productions after June 2022 are not included in that count.
+
+Citations:
+- Documentary Films Produced by Sahitya Akademi (Till date), sahitya-akademi.gov.in, https://sahitya-akademi.gov.in/films/documentaryfilms_list_28-06-2022.pdf, published 28 Jun 2022.
+- Documentary Films Produced by Sahitya Akademi (Till date), sahitya-akademi.gov.in, https://sahitya-akademi.gov.in/films/documentaryfilms_list_14-6-2021.pdf, published 14 Jun 2021.
+- Press Releases 2024–25 (notes ongoing documentary activity, including an award), sahitya-akademi.gov.in, https://sahitya-akademi.gov.in/media/pressrelease_2024.jsp, published 28 Aug 2025.",False,"The model answer does not provide the gold answer (157). Instead it hedges, gives a different total (162 as of 28 Jun 2022), and says the under-30-minute count cannot be determined — contradicting the definitive gold value. It therefore fails to match the factual claim in the gold answer.",53.231
+36,Who is the only female artist to have topped Spotify's list of most-streamed artists in three consecutive years (2020–2022)?,No one,"No one. No female artist topped Spotify’s overall most‑streamed artist list for three straight years in 2020–2022; Bad Bunny led all three years. Taylor Swift became the first female to top the overall yearly list later, in 2023 (and again in 2024).
+
+Spotify’s own 2022 Wrapped confirms Bad Bunny’s three‑peat (2020–2022). Independent summaries and datasets (Visual Capitalist and Wikipedia) also show Bad Bunny at No. 1 for those years, with Swift taking the top spot only from 2023 onward. A contemporary 2022 recap likewise notes Bad Bunny’s third straight year at No. 1, with Swift at No. 2 in 2022.
+
+Citations:
+- It’s Here: The Top Songs, Artists, Podcasts, and Listening Trends of 2022, newsroom.spotify.com, https://newsroom.spotify.com/2022-11-30/the-top-songs-artists-podcasts-and-listening-trends-of-2022/, Nov 30, 2022
+- Visualized: The Most Streamed Artist on Spotify (2014-2023), visualcapitalist.com, https://www.visualcapitalist.com/visualized-the-most-streamed-artist-on-spotify-2014-2023/, Nov 22, 2024
+- List of most-streamed artists on Spotify, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_most-streamed_artists_on_Spotify, Aug 28, 2025
+- Spotify Wrapped 2022: Here’s what happened this year, tuftsdaily.com, https://www.tuftsdaily.com/article/2022/12/spotify-wrapped-2022-heres-what-happened-this-year, Dec 2, 2022",True,"The model answer states that no female artist topped Spotify's most-streamed artist list in 2020–2022 and correctly identifies Bad Bunny as the leader for those years, which matches the gold answer 'No one.' The extra supporting details do not conflict with the gold answer.",47.577
+37,Which tropical rainforest represents a quarter of the total area of remaining tropical forests on Earth and comprises one of the largest and most biodiverse tracts of tropical rainforest in the world?,Congolian rainforests,"The Congo Basin tropical rainforest. It accounts for roughly one-quarter of the world’s remaining tropical forests and is among the largest and most biodiverse rainforest tracts globally.
+
+Multiple reputable sources note this “quarter” figure for the Congo Basin and its exceptional biodiversity and scale, including the Wilson Center and WWF, with recent scientific work in Nature reinforcing the Basin’s global significance for biodiversity conservation. While some references are older, they are widely cited and consistent; the 2024 Nature study specifically studies Congo Basin concessions, underscoring its status as one of the world’s largest and most biodiverse tropical forests.
+
+Citations:
+- Minerals, Forests, and Conflict in the Democratic Republic of the Congo, Wilson Center, wilsoncenter.org, https://www.wilsoncenter.org/event/minerals-forests-and-conflict-the-democratic-republic-the-congo, 2006-10-04.
+- FSC-certified forest management benefits large mammals in the Congo Basin, Nature, nature.com, https://www.nature.com/articles/s41586-024-07257-8, 2024-04-10.
+- Gift to the Earth: The Yaoundé Process and Central African Forests (noting ~25% of remaining tropical forests are in Central Africa/Congo Basin), WWF, assets.panda.org, https://wwfeu.awsassets.panda.org/downloads/y5finallr.pdf, n.d.",True,The model's answer identifies the Congo Basin (Congolian) tropical rainforest and states it comprises roughly one-quarter of remaining tropical forests and is among the largest and most biodiverse—matching the gold answer in meaning.,33.022
+38,"How many countries did both Donald Trump (during his first term) and Joe Biden visit during their presidencies, including the West Bank?",18,"- Donald Trump (first term, 2017–2021): 26 countries (counting the West Bank).
+- Joe Biden (2021–2025): 29 countries (28 countries plus the West Bank).
+
+The dedicated Trump trips page lists 19 trips to 26 countries and explicitly includes the West Bank among the destinations. An older aggregate page lists 24 countries for Trump’s first term, which appears outdated relative to the newer, more specific compilation. For Biden, Wikipedia tallies 21 trips to 28 countries and notes the West Bank separately; adding the West Bank brings his total to 29 when “including the West Bank.”
+
+Citations
+- List of international presidential trips made by Donald Trump, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Donald_Trump, published 2025-08-27
+- List of international trips made by presidents of the United States (Trump section), en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_international_trips_made_by_presidents_of_the_United_States, published 2025-07-27
+- List of international presidential trips made by Joe Biden, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Joe_Biden, published 2025-09-15
+- List of international trips made by presidents of the United States (Biden section), en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_international_trips_made_by_presidents_of_the_United_States, published 2025-07-27",False,"The model's answer gives totals of 26 (Trump) and 29 (Biden), which do not match the gold answer of 18. Therefore it is not equivalent to the gold answer.",60.543
+39,"What is the name of the in-place, stable comparison sorting algorithm with a worst-case time complexity of O(n log n) and a best-case time complexity of O(n)?",Block sort,"Block sort (also known as WikiSort/GrailSort).
+
+According to the (recent) Wikipedia overview, Block sort is an in-place, stable comparison sort with best-case O(n) and worst-case O(n log n) time, matching your criteria. Independent discussion on CS Stack Exchange also points to practical in-place, stable O(n log n) worst-case algorithms like WikiSort and GrailSort. Note that popular TimSort is stable with O(n) best and O(n log n) worst, but it is not strictly in-place, so Block/Wiki/GrailSort are the canonical fits.
+
+Citations:
+- Sorting algorithm (comparison table listing Block sort), wikipedia.org, https://en.wikipedia.org/wiki/Sorting_algorithm, 2025-09-07
+- Worst case O(n ln n) in place stable sort?, cs.stackexchange.com, https://cs.stackexchange.com/questions/2569/worst-case-on-ln-n-in-place-stable-sort, 2016-01-17",True,"The model's answer names 'Block sort' as the algorithm and explains its properties matching the gold answer. While it adds that implementations like WikiSort and GrailSort are related (a minor imprecision in naming), the core answer 'Block sort' is correct and matches the gold.",50.627
+43,What is the smallest cube number which can be expressed as the sum of two different positive cube numbers in two different ways?,"According to the Fermat's Last Theorem, it is impossible for a cube number to be a sum of two cube numbers.","1729. It is the smallest integer expressible as a sum of two positive cubes in two different ways: 1729 = 1^3 + 12^3 = 9^3 + 10^3.
+
+This classic result defines the first nontrivial taxicab number, Ta(2), and is documented in authoritative references: Wikipedia’s Taxicab number page and the dedicated 1729 article both state 1729 has exactly the two cube-sum representations above; Wolfram MathWorld concurs. These are recent and reputable summaries of the well-known Hardy–Ramanujan anecdote and the underlying number-theory fact.
+
+Citations
+- Taxicab number - Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Taxicab_number, 2025-07-27
+- 1729 (number) - Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/1729_(number), 2025-07-06
+- Taxicab Number -- from Wolfram MathWorld, mathworld.wolfram.com, https://mathworld.wolfram.com/TaxicabNumber.html, 2009-03-01
+- Never a Dull Number | American Scientist, americanscientist.org, https://www.americanscientist.org/article/never-a-dull-number, 2023-02-06",False,"The model answer (1729) is incorrect relative to the gold answer. 1729 is the smallest integer expressible as a sum of two positive cubes in two different ways, but it is not itself a perfect cube. The gold answer correctly invokes Fermat's Last Theorem: no positive cube can be written as the sum of two positive cubes, so there is no such cube number. The model therefore misinterpreted the question.",43.605
+40,What is the sum of all three-letter Roman numerals that read the same forwards and backwards?,5442,,False,"pipeline_error: Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}",62.116
+41,Which two countries share the longest continuous international border in the world by total length?,Kazakhstan and Russia,"Russia and Kazakhstan share the world’s longest continuous international land border, at about 7,600 km. By contrast, the Canada–United States border is the longest international border overall (about 8,891 km) but it is split into two separate segments (contiguous U.S.–Canada and Alaska–Canada), so it is not a single continuous stretch.
+
+Recent and authoritative sources distinguish “longest overall” (Canada–U.S.) from “longest continuous” (Russia–Kazakhstan). Wikipedia’s dedicated page on the Kazakhstan–Russia border (updated 2025) calls it the longest continuous international border (~7,598.6 km), and travel reference Daily Passport (2024) makes the same distinction. The International Boundary Commission and Wikipedia confirm the Canada–U.S. total length, but that figure includes two non-contiguous sections.
+
+Citations:
+- Kazakhstan–Russia border, Wikipedia, https://en.wikipedia.org/wiki/Kazakhstan%E2%80%93Russia_border, 2025-02-03
+- What Are the World's Longest International Borders?, Daily Passport, https://dailypassport.com/longest-international-borders/, 2024-03-11
+- Canada–United States border, Wikipedia, https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border, 2025-08-27
+- Boundary Facts, International Boundary Commission, https://www.internationalboundarycommission.org/en/the-boundary-and-you/interesting-facts.php, 2015-01-01",True,"The model answer identifies Russia and Kazakhstan as sharing the longest continuous international border, which matches the gold answer. The extra context about the Canada–U.S. border being longer overall but non-contiguous does not contradict the primary answer.",52.046
+42,"At which awards ceremony did the film Oppenheimer, a solemn three-hour biopic that became an unlikely billion-dollar box-office sensation, first win the Best Film award?",2023 St. Louis Film Critics Association Awards,"Capri Hollywood International Film Festival Awards (Capri, Italy) — on January 2, 2024.
+
+Wikipedia’s detailed accolades chronology lists Capri Hollywood as Oppenheimer’s earliest “Best Film/Best Picture” win that season. It subsequently won Best Motion Picture – Drama at the Golden Globes on January 7, 2024, and Best Film at the BAFTAs on February 18, 2024; some reports highlight BAFTA as the first major “Best Film” win, but strictly by date, Capri Hollywood came first.
+
+Citations:
+- List of accolades received by Oppenheimer (film) — Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_accolades_received_by_Oppenheimer_(film), published 2025-06-11
+- Golden Globes 2024 Winners List: 'Oppenheimer,' 'Succession' Win Big — Variety, variety.com, https://variety.com/2024/film/awards/golden-globes-2024-winners-list-1235859774/, published 2024-01-08
+- 'Oppenheimer' wins 7 prizes, including best picture, at BAFTAs — NPR, npr.org, https://www.npr.org/2024/02/19/1232376587/oppenheimer-best-picture-british-academy-film-awards, published 2024-02-19",False,"The model's answer names the Capri Hollywood International Film Festival (Jan 2, 2024) as the first Best Film win, which contradicts the gold answer (2023 St. Louis Film Critics Association Awards). The responses are not factually equivalent.",54.179
+45,How many countries were not listed as offering only paid access to YouTube Music at the time of its initial expansion in 2018?,4,"16.
+
+At the 2018 rollout, only South Korea was noted as “paid only” for YouTube Music, while other launch markets had a free, ad‑supported tier. The Verge reported YouTube Music/Premium launching across 17 countries by June 18, 2018, and Wikipedia’s YouTube Music page specifies that in the initial May 22 wave South Korea was uniquely paid-only. Reports on the June 18 expansion (e.g., The Next Web) also emphasize the free ad‑supported option in the added markets, reinforcing that only South Korea lacked a free tier then—so 17 total minus 1 paid‑only equals 16 not paid‑only.
+
+Sources:
+- YouTube Music and YouTube Premium officially launch in 17 countries, The Verge, theverge.com, https://www.theverge.com/2018/6/18/17475122/youtube-music-premium-launch-us-canada-uk (2018-06-18)
+- YouTube Music, Wikipedia, wikipedia.org, https://en.wikipedia.org/wiki/YouTube_Music (accessed version dated 2025-07-04)
+- YouTube Music launches in 12 more countries, including the UK and Canada, The Next Web, thenextweb.com, https://thenextweb.com/news/youtube-music-launches-in-12-more-countries-including-the-uk-and-canada (2018-06-18)",False,"The model answered 16, but the gold answer is 4. The model's reasoning (claiming only South Korea was paid-only and thus 17 total minus 1 = 16) contradicts the gold answer and is therefore incorrect.",54.079
+44,"What is the smallest positive integer that can be written as the sum of two perfect squares, with both of these perfect squares being prime numbers?",No square number is a prime number.,"8.
+
+Using prime squares means we consider squares of primes. The smallest prime is 2, so the smallest such sum is 2^2 + 2^2 = 8, which appears among the small integers representable as sums of two squares. Any other choice uses a larger prime and yields a larger sum (e.g., 2^2 + 3^2 = 13); if one additionally required the primes to be distinct, 13 would be the minimum.
+
+Citations:
+- A Curious Connection Between Squares and Primes, cantorsparadise.com, https://www.cantorsparadise.com/a-curious-connection-between-squares-and-primes-a8c75d552077, 2022-12-27.
+- L (4) For any primes p and q, p² and q² are …, askfilo.com, https://askfilo.com/user-question-answers-smart-solutions/l-4-for-any-primes-p-and-q-p2-and-q2-are-2-x-prime-numbers-y-3235353539383137, 2025-02-21.",False,"The model misinterprets the question. The gold answer states that no perfect square is a prime, so the requested number does not exist; the model instead computed the sum of squares of primes (2^2+2^2=8). These are not equivalent, so the model answer is incorrect.",73.28
+48,What is the valency of mercury in Mercury(I) chloride?,2,"Usually reported as 1: in mercury(I) chloride (Hg2Cl2), each Hg is in the mercurous (+1) state, so its valency is taken as 1. Note, however, that each Hg atom makes two bonds (Hg–Hg and Hg–Cl), so in a bonding-capacity sense it is divalent (2).
+
+Wikipedia identifies Hg in Hg2Cl2 as +1 oxidation state per Hg atom, reflecting the mercurous state commonly associated with valency 1 in school texts and exam prep sources. Multiple pedagogical sources explicitly state the mercurous ion has valency 1, contrasting it with the mercuric (Hg2+) valency 2. Structurally, Hg2Cl2 contains an Hg–Hg bond; thus each Hg is two-coordinate, which some references describe as valence 2 in terms of bonding. Given the ambiguity of “valency,” the conventional answer is 1, while the structural bonding count is 2.
+
+Citations:
+- Mercury(I) chloride, Wikipedia, en.wikipedia.org/wiki/Mercury(I)_chloride, 2024-12-24
+- Periodicity Of Valence Or Oxidation States Of Elements, byjus.com, https://byjus.com/chemistry/periodicity-of-valence-or-oxidation-states-of-elements/, 2023-06-02
+- The valency of mercurous ion is ______., Prepp, prepp.in, https://prepp.in/question/the-valency-of-mercurous-ion-is-663367cf0368feeaa57b6a1b, 2025-01-01
+- [Solved] The valency of mercurous ion is ______., Testbook, testbook.com, https://testbook.com/question-answer/the-valency-of-mercurous-ion-is-________--5ebba534f60d5d1c52b7c65a, 2025-04-22
+- Mercury Hg - Periodic Table - Online manual K-Tree, en.k-tree.ru, https://en.k-tree.ru/tools/chemistry/periodic.php?element=Hg, 2024-01-01",False,"The model's answer primarily states the valency is 1 (mercurous +1) and only qualifies that a bonding-count argument gives 2. The gold answer is 2, so the model's hedged/conflicting response does not match the gold answer.",41.719
+46,In what year did the deadliest Philippine typhoon of the first decade of the 21st century occur?,2004,"2006.
+
+Wikipedia’s overview of Philippine typhoons identifies Typhoon Durian (Reming) as the deadliest Philippine typhoon of the 2000s, with about 1,399 fatalities, occurring in 2006. Its dedicated article corroborates this Philippine death toll (citing EM-DAT). Note that some compilations list Winnie (2004) with a higher toll for 2000–2009, but the overview explicitly names Durian as the deadliest typhoon of that decade; Fengshen (2008) ranks close behind. Given recency and internal consistency, 2006 (Durian) is the best-supported answer.
+
+Citations:
+- List of Philippine typhoons – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_Philippine_typhoons, published 2025-08-22
+- Typhoon Durian – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Typhoon_Durian, published 2025-04-27
+- Typhoon Fengshen – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Typhoon_Fengshen, published 2025-06-30",False,"The model answered 2006, but the gold answer is 2004. The responses conflict, so the model's answer is incorrect. (The model also hedged by noting an alternate 2004 candidate, but its final year does not match the gold.)",63.895
+47,How many of the heaviest living animals can reach a maximum mass exceeding 60 tonnes?,6,"At least two: right whales (Eubalaena spp.) and the bowhead whale (Balaena mysticetus) are well-documented to exceed 60 tonnes at maximum mass. Sperm whales typically do not reach >60 t in credible modern sources; larger claims exist but are disputed.
+
+Authoritative pages list right whales up to about 90–100 t (and North Atlantic right whales at ~62–64 t), clearly above 60 t. Bowhead whales are reported up to ~90–100 t. By contrast, recent reputable summaries put male sperm whales at ~40–50 t, with >60 t figures treated as exceptional and poorly verified, so they are not counted here.
+
+Citations
+- North Pacific Right Whale (Eubalaena japonica) — Alaska Dept. of Fish & Game, adfg.alaska.gov, https://newsrelease.adfg.alaska.gov/index.cfm?adfg=rightwhale.printerfriendly (2017)
+- Right whale — Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Right_whale (updated 2025-04-11)
+- North Atlantic Right Whale — Smithsonian Ocean, ocean.si.edu, https://ocean.si.edu/ocean-life/marine-mammals/north-atlantic-right-whale (2023-05-11)
+- North Atlantic Right Whale — Oceana, oceana.org, https://oceana.org/marine-life/north-atlantic-right-whale/ (n.d.)
+- Bowhead whale — Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Bowhead_whale (updated 2025-06-30)
+- Bowhead Whale — NOAA Fisheries, fisheries.noaa.gov, https://www.fisheries.noaa.gov/species/bowhead-whale (2025-06-23)
+- Sperm whale — Britannica, britannica.com, https://www.britannica.com/animal/sperm-whale (2025-06-25)
+- Sperm Whale — Mass.gov, mass.gov, https://www.mass.gov/info-details/sperm-whale (2025-03-14)
+- Sperm whale — Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Sperm_whale (updated 2025-08-26)",False,"The gold answer is 6 but the model answer states ""at least two"" (right whales and bowhead) and excludes others, so it does not match the required count. The model's response gives a lower, conflicting number and hedges about other species instead of matching the gold answer.",55.618
+49,How many smoke grenade models listed in the Polish Land Forces equipment originate exclusively from the Soviet Union?,0,"Answer: 2. The RGD‑2B and RGD‑2CZ smoke grenades on the Polish Land Forces list are of Soviet origin; the other listed smoke grenade (UGD‑200) is Polish.
+
+Reasoning: The current “List of equipment of the Polish Land Forces” shows the RGD‑2 family variants RGD‑2B and RGD‑2CZ as smoke grenades of Soviet origin, while UGD‑200 is Polish-made. Although the article carries maintenance/reliability notes, multiple excerpts of the same updated page indicate the RGD‑2 variants’ Soviet origin. An older Military Wiki list also identifies RGD‑2 as Soviet and UGD‑200 as Polish, aligning with the count of two Soviet‑origin smoke grenade models.
+
+Sources:
+- List of equipment of the Polish Land Forces, Wikipedia, https://en.wikipedia.org/wiki/List_of_equipment_of_the_Polish_Land_Forces, published 2025-05-11
+- List of equipment of the Polish Land Forces, Military Wiki (Fandom), https://military-history.fandom.com/wiki/List_of_equipment_of_the_Polish_Land_Forces, published 2012-05-29",False,"The model answer states 2 Soviet-origin smoke grenade models (RGD-12B and RGD-12CZ), but the gold answer is 0. The model's claim therefore contradicts the gold answer and is incorrect.",58.609
+51,"According to the ICT Development Index (IDI) 2024, how many countries scored below 25?",2,"Four countries.
+
+The official ITU ICT Development Index (IDI) 2024 report states that four economies scored below 25: Chad (21.3), Sierra Leone (23.6), Burundi (24.4), and Yemen (24.7). This edition’s scores are based primarily on 2022 data due to reporting lags. Note that some secondary compilations (e.g., WorldPopulationReview) list fewer countries under 25, but the ITU report is the authoritative source for IDI 2024.
+
+Citations:
+- The ICT Development Index 2024, itu.int, https://www.itu.int/dms_pub/itu-d/opb/ind/d-ind-ict_mdd-2024-3-pdf-e.pdf (published: 2024)
+- ICT Development Index by Country 2025, worldpopulationreview.com, https://worldpopulationreview.com/country-rankings/ict-development-index-by-country (published: 2024-08-10)",False,"The model answer states four countries scored below 25, while the gold answer is 2. The responses are not equivalent; the model's claim contradicts the gold answer.",54.0
+52,"What percentage of the global mobile population is covered by 2G networks in 2024, according to the International Telecommunication Union (ITU)?",2,"The ITU’s 2024 Facts and Figures do not publish a standalone global percentage for 2G population coverage. Instead, ITU reports end‑2024 coverage for 5G (51%), 4G (92%), and “3G or better” (96%), and discusses where only 2G or no mobile broadband remains, mainly in rural areas.
+
+Because ITU’s 2024 materials aggregate coverage as “at least 3G/4G/5G” and focus on broadband access, they do not give an official global 2G-only coverage figure. Any precise 2G percentage for 2024 is therefore not stated by ITU in the cited release; only methodological notes confirm 2G is included in the broader “mobile signal” indicator. Sources: ITU’s 2024 mobile coverage overview and methodology.
+
+Citations:
+- Facts and Figures 2024 – Mobile network coverage, itu.int, https://www.itu.int/itu-d/reports/statistics/2024/11/10/ff24-mobile-network-coverage/ (published 2025-01-01)
+- Facts and Figures 2024 – Methodology, itu.int, https://www.itu.int/itu-d/reports/statistics/2024/11/10/ff24-methodology (published 2025-01-01)",False,"The model answer claims ITU does not publish a standalone 2G percentage and gives related coverage figures instead, while the gold answer specifies a numeric value of 2%. These are not equivalent; the model did not provide the gold answer's 2% figure.",51.713
+53,"According to the U.S. Census Bureau 2022 data, how many states had more than 25% of their population aged 25 and older holding an advanced degree?",1,"I can’t determine the number from the provided sources; none list the 2022 state-by-state shares with graduate/professional degrees needed to count states above 25%.
+
+The Census S1501 link supplied here is a methodology/notes page, not the actual 2022 table values by state. Other provided items give only single-geography examples (e.g., Virginia at 18.6% in 2022) or county-level context, which aren’t sufficient to tally states exceeding 25%. To answer definitively, you’d need the ACS 1-year 2022 S1501 table filtered for states and the “Graduate or professional degree” percentage column on data.census.gov.
+
+Citations:
+- S1501: Educational Attainment (ACS 1-year 2022) – methodology/notes, U.S. Census Bureau, data.census.gov/table/ACSST1Y2022.S1501, published 2024-09-30
+- People 25 Years and Over Who Have Completed a Graduate or Professional Degree: Virginia (2022 = 18.6%), FRED (U.S. Census Bureau ACS), fred.stlouisfed.org/series/GCT1503VA, published 2025-09-11
+- Educational Attainment dataset (context; cites ACS S1501 but not a 50-state list), Champaign County RPC, data.ccrpc.org/dataset/educational-attainment, updated 2024-10-16",False,"The gold answer is '1', but the model answer says it cannot determine the number and provides no numeric response. This contradicts the gold answer, so the model's answer is incorrect.",43.546
+60,"What was the average 911 call answer time in Washington D.C. on April 30, 2025?",3 seconds,"I don’t have any sources provided to verify this specific figure, so I can’t give a definitive answer.
+
+This metric is typically reported by D.C.’s Office of Unified Communications (OUC) on daily dashboards or performance reports, but without access to those documents for April 30, 2025, I can’t cite a value. If you can share the relevant report or allow me to run a web search, I can locate the exact average 911 call answer time and provide a sourced citation.
+
+Citations:
+- No sources were provided.",False,The model did not provide the numeric answer (3 seconds) from the gold. Instead it declined to give a value due to lack of sources. That contradicts the gold answer and thus is incorrect.,11.347
+50,How many films was Brad Pitt credited as both an actor and a producer (excluding executive producer roles) before the Covid-19 pandemic?,12,"Nine. Before 2020, Brad Pitt was credited as both an actor and a producer (not executive producer) on: The Assassination of Jesse James by the Coward Robert Ford (2007); The Tree of Life (2011); Moneyball (2011); Killing Them Softly (2012); 12 Years a Slave (2013); World War Z (2013); The Big Short (2015); War Machine (2017); and Ad Astra (2019).
+
+This count is drawn from Wikipedia’s filmography listings that identify his overlapping actor/producer credits and explicitly flag executive-producer-only cases like Fury (2014), which is excluded. Plan B’s company page corroborates these Pitt-starring titles as Plan B productions across the 2007–2019 period. Some summaries ambiguously include Once Upon a Time in Hollywood (2019), but authoritative credit listings do not support Pitt as a producer on that film, so it is not counted.
+
+Citations:
+- Brad Pitt filmography, Wikipedia, https://en.wikipedia.org/wiki/Brad_Pitt_filmography, published 2025-07-31
+- Plan B Entertainment, Wikipedia, https://en.wikipedia.org/wiki/Plan_B_Entertainment, published 2025-05-20
+- Brad Pitt filmography (duplicate listing), Wikipedia, https://en.wikipedia.org/wiki/Brad_Pitt_filmography, published 2025-07-31",False,"The model's answer states nine films and lists nine titles, but the gold answer is 12. Because the counts do not match, the model's response is incorrect.",97.539
+54,"As reported by the Food and Agriculture Organization of the United Nations, which nation ranked as the world’s second‑largest rice producer in 2023?",China,"China.
+
+FAO’s FAOSTAT dataset (as compiled on Wikipedia) shows that by 2022 India led global rice production with China second; FAO’s 2024 data release extends the same FAOSTAT series through 2023. While the provided FAO pages don’t display a 2023 country table, this is the most recent FAO-based ranking available in the docs. Note that some non‑FAO sources (e.g., USDA/Statista on a milled‑basis) list China first for 2022/23, but for FAO/FAOSTAT reporting, China ranks second.
+
+Citations:
+- Agricultural production statistics 2010–2023, FAO (fao.org), https://www.fao.org/statistics/highlights-archive/highlights-detail/agricultural-production-statistics-2010-2023/en, published 2024-12-20
+- List of countries by rice production (FAOSTAT-sourced), Wikipedia (wikipedia.org), https://en.wikipedia.org/wiki/List_of_countries_by_rice_production, last updated 2025-08-09 (shows 2022 FAOSTAT with India 1st, China 2nd)
+- World Food and Agriculture – Statistical Yearbook 2023, FAO (openknowledge.fao.org), https://openknowledge.fao.org/server/api/core/bitstreams/6e04f2b4-82fc-4740-8cd5-9b66f5335239/content, published 2023-11-17 (latest edition uses 2021 data; more recent rankings require FAOSTAT)",True,"The model explicitly answers 'China,' which matches the gold answer. The additional explanation and citations do not contradict this and support the FAO/FAOSTAT-based ranking.",61.081
+59,"According to United Nations data from 2015, what percentage of national parliamentary seats in Northern America were held by women?",21.8,"21.8% of national parliamentary seats in Northern America were held by women in 2015.
+
+This figure comes from the United Nations Statistical Yearbook (63rd issue), which compiles Inter‑Parliamentary Union data “as of January” for each year and lists Northern America at 21.8% for 2015. An earlier UN Statistical Yearbook table (62nd issue) reported 22.3% “as of February” 2015; the later, more recent compilation appears to standardize the reference date to January, yielding the 21.8% figure. Given the recency and standardized dating, 21.8% is the preferable UN figure for 2015.
+
+Citations:
+- UN Statistical Yearbook, 63rd issue: 4 Proportion of seats held by women in national parliament, data.un.org, https://data.un.org/_Docs/SYB/PDFs/SYB63_317_202009_Seats%20held%20by%20Women%20in%20Parliament.pdf, published 2020-09 (table notes: data as of January).
+- UN Statistical Yearbook, 62nd issue: Proportion of seats held by women in national parliament, data.un.org, https://data.un.org/_Docs/SYB/PDFs/SYB62_317_201905_Seats%20held%20by%20Women%20in%20Parliament.pdf, published 2019-05 (table notes: data as of February).",True,"The model answer gives 21.8% and explicitly states it refers to UN data for 2015, matching the gold answer. Additional context and citations do not contradict the reported figure.",43.805
+57,"According to United Nations data from 2021, what percentage of national parliamentary seats in Northern Africa were held by women?",24.3,"24.31% of national parliamentary seats in Northern Africa were held by women in 2021.
+
+This figure comes from the United Nations Statistical Yearbook tables (using Inter‑Parliamentary Union data), which list Northern Africa at 24.31% as of January 1, 2021. Multiple UN Yearbook editions (2021, 2023, 2024 releases) consistently report the same 2021 value, reinforcing its reliability. Note the UN reports this indicator as of January each year, so values reflect the situation at the start of 2021.
+
+Citations:
+- 5 Proportion of seats held by women in national parliament (Sixty-fourth edition), data.un.org, https://data.un.org/_Docs/SYB/PDFs/SYB64_317_202110_Seats%20held%20by%20women%20in%20Parliament.pdf, published Oct 2021.
+- Proportion of seats held by women in national parliament (Sixty-sixth issue), data.un.org, https://data.un.org/_Docs/SYB/PDFs/SYB66_317_202310_Seats%20held%20by%20women%20in%20Parliament.pdf, published Oct 2023.
+- Proportion of seats held by women in national parliament (Sixty-seventh issue), data.un.org, https://data.un.org/_Docs/SYB/PDFs/SYB67_317_202411_Seats%20held%20by%20women%20in%20Parliament.pdf, published Nov 2024.",True,The model's answer (24.31%) matches the gold answer (24.3%)—the difference is a trivial rounding; the model also cites UN sources consistent with the 2021 figure.,54.572
+56,"According to 2023 data from the U.S. Environmental Protection Agency, which sector produced the lowest CO₂ emissions in the state of Indiana?",Pulp and Paper,"I can’t determine the lowest-emitting sector from the 2023 EPA data for Indiana based on the provided documents alone. The EPA’s 2023 GHGRP overview points to Figure 6 and the FLIGHT tool for the state-by-sector breakdown, but those specific Indiana sector values aren’t included in the excerpts here.
+
+EPA’s GHGRP covers direct emissions from large facilities and publishes 2023 state-by-sector data viewable in FLIGHT; the state totals exclude certain categories (e.g., some oil/gas segments and electric distribution) and are not full statewide inventories. To identify Indiana’s lowest 2023 sector, set State=Indiana and Year=2023 in FLIGHT and view the Sector tab; the GHGRP 2023 overview confirms this is the correct source for that breakdown. The “Emissions by Location” page explains these scope nuances and directs users to FLIGHT for state/sector details.
+
+Citations
+- Greenhouse Gas Reporting Program 2023 Overview, epa.gov, https://www.epa.gov/system/files/documents/2024-10/ghgrp-2023-overview-profile.pdf, published 2024-10-15
+- EPA Facility Level GHG Emissions Data (FLIGHT), epa.gov, https://ghgdata.epa.gov/ghgp/main.do?site_preference=normal, updated 2024-08-16
+- GHGRP Emissions by Location | US EPA, epa.gov, https://www.epa.gov/ghgreporting/ghgrp-emissions-location, published 2019-07-26",False,"The model did not provide the gold answer. The question asks which sector produced the lowest 2023 CO2 emissions in Indiana (gold: ""Pulp and Paper""); the model instead stated it could not determine the lowest-emitting sector from the provided documents and gave instructions to consult EPA FLIGHT. This fails to match the gold answer.",68.411
+55,"Based on data from the U.S. Environmental Protection Agency, which year between 2010 and 2020 saw the highest CO₂ emissions from crop cultivation in the United States?",2018,"2017. EPA’s Agriculture inventory shows 2017 had about 8.0 MMT CO2 Eq from crop cultivation (≈3.1 from liming + 4.9 from urea), the highest total within 2010–2020.
+
+EPA’s Inventory attributes agricultural CO2 primarily to liming soils and urea fertilization. The 2023 Agriculture chapter reports liming at ~3.1 MMT CO2 Eq in 2017, and urea at ~4.9, totaling ~8.0—higher than 2018–2020. More recent Inventory editions show 2020 at about 7.6–7.7 MMT CO2 Eq (liming ~2.4–2.5; urea ~5.1–5.3), which remains below 2017, so 2017 stands as the peak in 2010–2020 based on the latest EPA data.
+
+Citations:
+- Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990–2021 – Chapter 5, Agriculture, EPA (epa.gov), https://www.epa.gov/system/files/documents/2023-04/US-GHG-Inventory-2023-Chapter-5-Agriculture.pdf, 2023
+- Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990–2020 – Chapter 5, Agriculture, EPA (epa.gov), https://www.epa.gov/system/files/documents/2022-04/us-ghg-inventory-2022-chapter-5-agriculture.pdf, 2022
+- Draft Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990–2022 – Chapter 5, Agriculture, EPA (epa.gov), https://epa.gov/system/files/documents/2024-02/us-ghg-inventory-2024-chapter-5-agriculture.pdf, 2024 (draft)",False,"The model answer states 2017 as the peak year, but the gold answer is 2018. Because the model's response gives a different year than the gold standard, it is incorrect despite providing supporting numbers and citations.",76.286
+58,"How much did the infant mortality rate (per 1,000 live births) decline in Northern Africa between 2010 and 2021, according to United Nations data?",8.7,"I can’t state a precise decline because the provided UN documents here do not list Northern Africa’s infant mortality rate for both 2010 and 2021. The needed figures are in the UN Population Division’s UNdata series for “Infant mortality rate” (variableID:77), which can be filtered to Northern Africa to read the 2010 and 2021 values and compute the difference.
+
+Reasoning: The IGME/UNICEF reports included focus on under‑five or neonatal mortality and don’t provide Northern Africa’s IMR for 2010 and 2021, while the 2023/2024 IGME materials referenced don’t list those two specific years for IMR in the excerpts provided. The authoritative UNdata/WPP 2024 dataset explicitly contains regional IMR time series (including Northern Africa), but the exact values are not shown in the materials supplied here; without those numbers, a verified decline cannot be calculated from the provided sources.
+
+Citations:
+- UNdata – Infant mortality rate, for both sexes (variableID:77), United Nations, https://data.un.org/Data.aspx?d=PopDiv&f=variableID:77 (last update noted 2024-10-16)
+- World Population Prospects 2024 – UNdata regional series (filter includes Northern Africa), United Nations, http://data.un.org/Data.aspx?q=africa&d=PopDiv&f=variableID%3A77%3BcrID%3A710%2C903%2C910%2C911%2C912%2C913%2C914%2C947 (2024-10-16)
+- UN IGME, Levels & Trends in Child Mortality 2023 (overview excerpt; does not list 2010/2021 IMR for Northern Africa in the provided section), everywomaneverychild-lac.org, https://www.everywomaneverychild-lac.org/wp-content/uploads/2024/03/UNIGME-2023-Child-Mortality-Report-3.pdf (2024-03-13)",False,"The model refused to provide a numeric decline and said the data were unavailable, whereas the gold answer gives a specific value (8.7). The model's response does not match the gold answer and therefore is incorrect.",69.619
+63,"What was the official retail price per liter (in VND, inclusive of VAT and environmental tax) of RON 92-III gasoline on April 24, 2025, according to PetroVietnam Oil Corporation (PVOIL)?",19.630 VND,"I can’t confirm the PVOIL official retail price for “RON 92-III” on 24/04/2025 from the provided sources. The available PVOIL pricing page only shows prices as of 13/03/2025, and PVOIL typically lists “E5 RON 92-II,” not “RON 92-III.”
+
+Specifically, PVOIL’s price page (inclusive of VAT and environmental tax) lists E5 RON 92-II and RON 95-III as of 13/03/2025, but does not cover the 24/04/2025 adjustment. A third-party price board dated 30/04/2025 also lists E5 RON 92-II and RON 95-III, not “RON 92-III,” suggesting the product name in the question may not align with PVOIL’s catalog. The Petrolimex press-release page referenced does not provide PVOIL prices. Without a PVOIL notice for 24/04/2025 in the docs, a definitive price can’t be cited.
+
+Citations:
+- Tin giá xăng dầu (PVOIL price adjustments; includes VAT and environmental tax), pvoil.com.vn, https://www.pvoil.com.vn/tin-gia-xang-dau, published 2025-03-13 (page shows prices as of 13/03/2025)
+- Giá xăng dầu vùng 1, vùng 2 gồm những tỉnh nào? (regional price board showing E5 RON 92-II and RON 95-III on 30/04/2025), chogia.vn, https://chogia.vn/gia-xang-dau-vung-1-vung-2-gom-nhung-tinh-nao-15010/, published 2024-04-15 (page content updated through 30/04/2025)
+- Thông cáo báo chí (Petrolimex press releases; not PVOIL pricing), petrolimex.com.vn, https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi.html, accessed for context on 2025-04-26",False,"The model answer does not provide the requested official price and instead claims it cannot confirm PVOIL's RON 92-III price on 24/04/2025. The gold answer gives a specific value (19.630 VND), so the model's response is not equivalent to the gold answer.",44.744
+61,"As of 2022, how many Indian states had any political party win more than 50% of the vote in assembly elections exactly twice?",7,"Short answer: Likely six states. The last explicit list (2017) had seven, but subsequent results reduce it to six by 2022.
+
+Why: Factly’s 2017 analysis names seven states where a single party had crossed 50% vote share in assembly elections exactly twice: Andhra Pradesh, Delhi, Himachal Pradesh, Maharashtra, Nagaland, Odisha, and Rajasthan. Factly’s updated 2022 analysis confirms overall counts have changed (e.g., Gujarat up to five such instances) but does not tabulate the “exactly twice” category. Given Delhi recorded another >50% result after 2017, the 2017 “seven” appears outdated; the most reasonable 2022 count is six. Because the 2022 piece doesn’t list the exact-twice states, this is an informed inference rather than a line-by-line tally from that article.
+
+Citations:
+- How many times did a Political Party secure more than 50% of the polled votes? (2017 analysis listing “exactly twice” states), factly.in, https://factly.in/many-times-political-party-get-50-votes/, published 2017-12-06
+- How many times did a Political Party secure more than 50% of the polled votes? (updated counts and 2022 Gujarat), factly.in, https://factly.in/many-times-political-party-get-50-votes-2/, published 2022-12-20",False,The model answer gives 'Likely six states' and hedges that the 2017 list had seven but was reduced by 2022—this contradicts the gold answer of 7 and is presented as an uncertain inference rather than a definitive match to the gold. Therefore it does not match the gold answer.,78.719
+66,"According to Vietcombank's exchange rate table on May 1, 2025, what was the cash buying rate for the US dollar (USD)?","25,790.00","25,790 VND per USD.
+
+Multiple independent sources that cite Vietcombank’s exchange rate table for 01/05/2025 report the USD cash buying rate (Mua tiền mặt) at 25,790 VND/USD. Webgia’s archived VCB table for that date shows 25,790, and two Vietnamese news outlets (Congthuong and Báo Hà Tĩnh) on May 1 corroborate the same figure. Vietcombank’s current site does not expose a browsable historical table for that date, so these contemporaneous reports are used.
+
+Sources:
+- Tỷ giá ngoại tệ Vietcombank ngày 01/05/2025 - Web Giá, webgia.com, https://webgia.com/ty-gia/vietcombank/01-05-2025.html, published 2025-09-16 (page for 01/05/2025)
+- Tỷ giá USD hôm nay 01/05/2025: Đồng USD có tín hiệu tốt, congthuong.vn, https://congthuong.vn/ty-gia-usd-hom-nay-01052025-dong-usd-co-tin-hieu-tot-385652.html, published 2025-05-01
+- Tỷ giá USD hôm nay 1/5/2025: Đồng USD có tín hiệu tốt - Báo Hà Tĩnh, baohatinh.vn, https://baohatinh.vn/ty-gia-usd-hom-nay-152025-dong-usd-co-tin-hieu-tot-post287013.html, published 2025-04-30",True,"The model's answer gives the same numeric value (25,790) and unit (VND per USD) as the gold answer (25,790.00), so it is factually equivalent.",40.681
+64,"I am a father of two undergraduate sons enrolling in Virginia Tech's Virtual Campus for Summer 2025. One is a Virginia resident taking 6 credit hours, and the other is a non-resident taking 8 credit hours. What is the total tuition I need to pay for both?","$14,746","$14,746.00 total tuition.
+- Virginia resident (6 credits): $3,288.00
+- Non-resident (8 credits): $11,458.00
+
+Virginia Tech’s Summer 2025 Undergraduate Virtual Campus tuition is charged per credit hour: $548.00 for in-state and $1,432.25 for out-of-state. The Bursar’s Summer 2025 rate table shows totals of $3,288.00 for 6 credits (resident) and $11,458.00 for 8 credits (non-resident), which sum to $14,746.00. This figure is tuition only; mandatory fees (e.g., library and facility fees) may apply separately. Rates are from the official Summer 2025 Bursar PDF linked on the current Tuition & Fee Rates page.
+
+Citations
+- Tuition and Fees for Summer Semester 2025 (Undergraduate Virtual Campus rates), bursar.vt.edu, https://www.bursar.vt.edu/content/dam/bursar_vt_edu/tuition/summer-2025/202506%20Tuition%20Fee%20Rates.pdf, published date not listed.
+- Tuition & Fee Rates | Bursar's Office, bursar.vt.edu, https://www.bursar.vt.edu/tuition-fee-rates/tuition-fees.html, published 2025-05-27.",True,"The model answer gives the same total ($14,746) as the gold answer, with a correct breakdown (6 credits at $548 = $3,288; 8 credits at $1,432.25 = $11,458) and an accurate sum. Additional notes about fees do not conflict with the gold answer.",52.396
+68,"If I randomly select i.i.d. samples from a distribution n times, the distribution of the sampled variables will approximately follow a normal distribution as n becomes very large. This statement is based on which theory?",There is no theory that supports this statement.,"Central Limit Theorem (specifically the i.i.d. Lindeberg–Levy form).
+
+The CLT says that for i.i.d. draws with finite mean and variance, the sum (or sample mean) has a sampling distribution that becomes approximately normal as n grows large—regardless of the original population’s shape. Note this applies to the distribution of the sum/average, not the distribution of the individual sampled variables themselves. See recent and authoritative expositions: Wikipedia’s CLT entry and standard course notes from Washington and MIT.
+
+Citations
+- Central limit theorem – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Central_limit_theorem, 2025-08-31
+- Limit Theorems 5.7.1 The Sample Mean – University of Washington (course notes), courses.cs.washington.edu, https://courses.cs.washington.edu/courses/cse312/22wi/files/student_drive/5.7.pdf, n.d.
+- Central Limit Theorem and the Law of Large Numbers (Class notes) – MIT, math.mit.edu, https://math.mit.edu/~dav/05.dir/class6-prep.pdf, n.d.",True,"The model correctly explains that the Central Limit Theorem is often cited but clarifies the key point: CLT applies to sums/means of i.i.d. samples, not to the marginal distribution of individual sampled variables. Thus it conveys that no theory supports the original (incorrect) statement, matching the gold answer.",32.423
+65,"Which Vietnamese professor explained the mysterious case of two monks said to have been meditating for over 400 years, as shown in a YouTube video posted on April 4, 2023?",Nguyen Lan Cuong,"Professor Nguyễn Lân Cường.
+
+Multiple Vietnamese reports identify Prof. Nguyễn Lân Cường as the anthropologist/archaeologist who examined and publicly explained the two preserved monk bodies at Dau Pagoda, often cited when this “meditating for ~400 years” case is discussed. Danviet and Pháp Luật Online quote him as the expert offering scientific explanations and cautioning about evidence; this aligns with the likely identity of the professor featured in the April 4, 2023 YouTube video, even though that video itself isn’t among the provided sources.
+
+Citations:
+- Chùa Đậu-danh thắng trời Nam (kỳ 2): Toàn thân xá lợi 2 nhà sư..., Danviet.vn, https://danviet.vn/xa-loi-la-gi-toan-than-xa-loi-la-gi-vi-sao-chua-ly-giai-duoc-xa-loi-2-thien-su-chua-dau-20211213121639319-d991562.html, 2021-12-14
+- Giải mã hiện tượng xá lợi toàn thân ở chùa Đậu, baophapluat.vn, https://baophapluat.vn/giai-ma-hien-tuong-xa-loi-toan-than-o-chua-dau-post215271.html, 2016-04-08
+- Thêm những lý giải về nhục thân của thiền sư chùa Đậu, phatgiao.org.vn, https://phatgiao.org.vn/them-nhung-ly-giai-ve-nhuc-than-cua-thien-su-chua-dau-d34500.html, 2019-04-04",True,"The model answer names Professor Nguyễn Lân Cường, which matches the gold answer (Nguyen Lan Cuong). The response consistently identifies him as the expert who explained the case, so it is factually equivalent.",60.082
+62,"How many hotels in the United States have more than 3,500 rooms?",13,"About 11 U.S. hotels have more than 3,500 rooms, virtually all in Las Vegas. If you count only stand‑alone hotels (not combined resort pairs like Wynn+Encore), the count is 10.
+
+Reasoning: The 2025 Wikipedia “List of largest hotels” shows U.S. properties over 3,500 rooms including The Venetian Resort, MGM Grand, Wynn & Encore (combined), Aria, Excalibur, Caesars Palace, Bellagio, Circus Circus, Fontainebleau, and Resorts World; Flamingo is listed under 3,500 there (3,460) [2025-04-02]. The 2025 “List of Las Vegas Strip hotels” independently confirms most counts and adds Luxor at 4,407 rooms, which pushes the total to 11; however, it shows Flamingo above 3,500 and Caesars below, conflicting with the other list [2025-04-05]. Given the cross-check, the stable set over 3,500 is: MGM Grand, Venetian (and the combined Venetian Resort), Wynn+Encore (combined), Aria, Excalibur, Bellagio, Circus Circus, Fontainebleau, Resorts World, Luxor, and likely Caesars (not Flamingo), yielding about 11; excluding combined resorts (Wynn+Encore) yields 10.
+
+Citations:
+- List of largest hotels, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_largest_hotels, published 2025-04-02
+- List of Las Vegas Strip hotels, en.m.wikipedia.org, https://en.m.wikipedia.org/wiki/List_of_Las_Vegas_Strip_hotels, published 2025-04-05",False,"The model answer reports 'about 11' (or 10 if excluding combined resorts), whereas the gold answer is 13. The model therefore does not match the gold count and hedges between multiple values rather than giving the gold's number.",89.868
+69,Who is currently the most highly decorated IOI contestant with 5 golds and 1 bronze medal?,No contestant has won 5 golds and 1 bronze medal at IOI.,"No IOI contestant matches “5 golds and 1 bronze.” You’re likely thinking of Zhuo Qun (Alex) Song, who has 5 golds and 1 bronze at the International Mathematical Olympiad (IMO), not the IOI. In IOI history, the most decorated contestant is Gennady Korotkevich, with 6 golds and 1 silver.
+
+Wikipedia’s page on Zhuo Qun Song explicitly calls him the most decorated IMO contestant with five golds and one bronze, which is a math olympiad record, not informatics. The IOI overview lists Gennady Korotkevich’s IOI record as six golds plus one prior silver, making him the top IOI medalist; no source shows a 5-gold/1-bronze IOI record. These are the most recent authoritative summaries from Wikipedia.
+
+Citations:
+- Zhuo Qun Song - Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Zhuo_Qun_Song, 2025-07-30
+- International Olympiad in Informatics - Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/International_Olympiad_in_Informatics, 2025-08-12",True,"The model answer states that no IOI contestant has 5 golds and 1 bronze and clarifies the likely confusion with Zhuo Qun Song (IMO), which matches the gold answer. It adds correct supporting details (Gennady Korotkevich's IOI record) without contradicting the gold answer.",43.13
+67,"According to Private Equity International's 2024 ranking, among all non-U.S.-based private equity firms with at least $30 billion raised over the past five years, which firm has the latest founding date?",Brookfield Asset Management,"I can’t determine this from the provided sources. The 2024 PEI 300 ranking (which would identify non-U.S. firms with ≥$30 billion raised over five years) is behind a paywall in all available PEI links, and the only open summary provided reflects 2023 data, not 2024.
+
+Private Equity International’s pages confirm the existence of the PEI 300 and the 2024/2025 editions, but the actual firm-by-firm list is gated. The Visual Capitalist/Voronoi summary we have cites PEI data as of March 31, 2023, so it cannot answer a 2024-specific question. Without access to the 2024 list in the supplied documents, I can’t reliably identify which non-U.S. firm meeting the ≥$30B threshold has the most recent founding date.
+
+Citations
+- PEI 300: The World's Largest Private Equity Firms, privateequityinternational.com, https://www.privateequityinternational.com/pei-300/, published 2025-09-05
+- Private Equity Rankings | Analysis & Data, privateequityinternational.com, https://www.privateequityinternational.com/private-equity-rankings/, published 2025-07-01
+- The World's Largest Private Equity Firms, voronoiapp.com (Visual Capitalist summary), https://www.voronoiapp.com/money/The-Worlds-Largest-Private-Equity-Firms-1236, published 2024-05-08",False,"The model answered it could not determine the firm from the sources, whereas the gold answer identifies Brookfield Asset Management. The model failed to provide the correct firm.",74.015
+72,What is the title of the latest concert documentary film featuring Kendrick Lamar?,Renaissance: A Film by Beyoncé,"The Pop Out: Ken & Friends (2024).
+
+IMDb lists a 2024 concert documentary of Kendrick Lamar’s Juneteenth live performance at the Kia Forum titled “The Pop Out: Ken & Friends,” making it more recent than his 2022 concert film “Kendrick Lamar Live: The Big Steppers Tour.” Earlier sources that cite the 2022 Amazon Prime Video release are now outdated as the 2024 title is newer. 
+
+Citations:
+- The Pop Out: Ken & Friends (2024) — IMDb, imdb.com, https://www.imdb.com/title/tt32655276/ (Published 2024-06-19)
+- The Big Steppers Tour — Wikipedia, wikipedia.org, https://en.wikipedia.org/wiki/The_Big_Steppers_Tour (Updated 2025-06-04)
+- Kendrick Lamar Live: The Big Steppers Tour — Wikipedia, wikipedia.org, https://en.wikipedia.org/wiki/Kendrick_Lamar_Live:_The_Big_Steppers_Tour (Updated 2024-09-05)",False,"The model's answer ('The Pop Out: Ken & Friends (2024)') does not match the gold answer ('Renaissance: A Film by Beyoncé'). They are different titles featuring different artists, so the model response does not match the gold answer in meaning.",35.659
+73,"Which organization is the world's largest card payment processing organization, providing credit cards, debit cards, and electronic payment systems?",UnionPay,"Visa Inc. — it operates the VisaNet network and is widely cited as the world’s largest card payment processing organization. Note: “largest” varies by metric; Visa leads by recent global transaction counts, while UnionPay is often cited as largest by total payment value.
+
+Reasoning: Visual Capitalist (2024) reports Visa processed the most transactions in 2023 (≈267B), ahead of UnionPay (≈228B), supporting Visa as largest by volume of transactions. FinTech Magazine (2024) also ranks Visa No. 1 among payment networks. However, Wikipedia notes that UnionPay became largest by total payment value around 2015 and remains dominant in China—so by value, some sources still place UnionPay first. Given recency and transaction-count data, Visa is the best-supported answer, with the caveat about differing metrics.
+
+Citations:
+- Comparing Visa, Mastercard & UnionPay Transaction Volumes, visualcapitalist.com, https://www.visualcapitalist.com/visa-mastercard-unionpay-transaction-volumes/, 2024-07-16
+- Top 10: Payment Networks | FinTech Magazine, fintechmagazine.com, https://fintechmagazine.com/top10/top-10-payment-networks, 2024-10-09
+- UnionPay - Wikipedia, wikipedia.org, https://en.wikipedia.org/wiki/UnionPay, 2025-08-17
+- Visa Inc. - Wikipedia, wikipedia.org, https://en.wikipedia.org/wiki/Visa_Inc., 2025-09-10",False,"The model answered 'Visa Inc.' while the gold answer is 'UnionPay'. This is a direct contradiction. Although the model hedges and cites metrics (transaction count vs. payment value), its final choice does not match the gold answer, so it is incorrect.",33.432
+74,"How many seasons are there in the Indonesian version of the game show ""Name That Tune""?",6,"Seven. The Indonesian adaptation, Berpacu dalam Melodi, has had seven seasons/runs across different networks (1988–1998; 2000–2005; 2013–2014; 2014–2016; 2017; 2021; 2025).
+
+The Indonesian Wikipedia page explicitly enumerates seven seasons through 2025 with episode counts and network details. The English Wikipedia’s international versions table lists the same seven Indonesian runs, including the 2025 MNCTV revival, aligning with that count. An older aggregation on namethattune.com lists only four periods and appears outdated compared to the 2025-updated Wikipedia entries.
+
+Citations:
+- Berpacu dalam Melodi, id.wikipedia.org, https://id.wikipedia.org/wiki/Berpacu_dalam_Melodi, published 2025-04-26
+- Name That Tune (International versions table), en.wikipedia.org, https://en.wikipedia.org/wiki/Name_That_Tune, published 2025-06-06
+- History – Name That Tune (Indonesia entry), namethattune.com, http://namethattune.com/index.php/history/, published 2025-01-01",False,"The gold answer is 6 seasons but the model answer states 7 seasons. Because the model's numeric answer does not match the gold answer, it is incorrect.",33.663
+70,Which non-American agency has the most followers on X?,Office of the Prime Minister of India,"Short answer:
+- If you mean a news agency/outlet: BBC Breaking News (@BBCBreaking, UK) appears to be the most‑followed non‑American “agency” on X, with 50M+ followers reported in 2023 (≈48.8M in 2022).
+- If you meant a government agency: none of the provided sources offers reliable, up‑to‑date follower rankings, so I can’t confirm which non‑U.S. government agency is most followed.
+
+Reasoning:
+- Multiple lists of top news accounts indicate BBC Breaking News as the highest‑followed major non‑U.S. outlet on X, with Soaster (Mar 2023) citing “50M+” and Starter Story (2022) listing 48.8M for BBC Breaking, both placing it behind U.S. accounts like CNN Breaking News but ahead of other non‑U.S. brands such as Reuters or Al Jazeera. The Wikipedia “most‑followed X accounts” page (updated 2025) corroborates overall standings for top news brands (e.g., CNNBRK at the top), though it doesn’t explicitly list BBC Breaking in its excerpt; still, the non‑U.S. leader among news outlets in the provided sources is BBC Breaking. For government agencies, the supplied documents are either country‑specific, methodological, or lack follower counts, so a definitive non‑U.S. government‑agency leader cannot be determined from them.
+
+Citations:
+- Best Twitter Accounts For World News – Soaster, soaster.com, https://soaster.com/the-10-best-twitter-accounts-for-world-news/ (Published: 2023-03-18)
+- 15 News Accounts You Must Follow On Twitter [2025] – Starter Story, starterstory.com, https://www.starterstory.com/news-twitter-accounts (Published: 2022-01-26)
+- List of most-followed Twitter accounts – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_most-followed_Twitter_accounts (Last updated: 2025-08-30)",False,The model's answer does not match the gold answer. The gold response identifies the Office of the Prime Minister of India (a specific non-American agency) as the most-followed; the model instead cites BBC Breaking News (a UK news outlet) for news agencies and indicates it cannot determine the leading non-U.S. government agency. Thus the model failed to provide the gold answer and gave conflicting/incorrect information.,56.851
+71,In what month and year was the water level of Lake Powell last below 3550 feet?,September 2025,"April 2023.
+
+The National Park Service’s Glen Canyon page documents Lake Powell at 3,524.50 feet on April 29, 2023—well below 3,550 feet—and shows it rising above 3,550 feet by June 21, 2023. More recent Bureau of Reclamation materials project the lake could drop below 3,550 feet again around late 2025 (end-of-water-year projection near 3,548.45 ft), but that was a forecast, not a confirmed observation as of the cited dates. Therefore, the last confirmed instance below 3,550 ft was April 2023.
+
+Citations:
+- Changing Lake Levels - Glen Canyon National Recreation Area, nps.gov, https://www.nps.gov/glca/learn/changing-lake-levels.htm, updated 2025-04-29 (shows 3,524.50 ft on 2023-04-29 and >3,550 ft by 2023-06-21)
+- Glen Canyon Dam | Water Operations | UC Region, usbr.gov, https://www.usbr.gov/uc/water/crsp/cs/gcd.html, last updated 2025-07-17 (projects end-of-2025 elevation near 3,548.45 ft)",False,"The model's answer ('April 2023') does not match the gold answer ('September 2025'). They give different month/year values, so the model's response is incorrect with respect to the gold answer.",60.937
+76,Which American airline has most recently filed for Chapter 7 bankruptcy protection?,Evergreen International Airlines,"Evergreen International Airlines — it filed for Chapter 7 liquidation on December 31, 2013. No U.S. airline has filed a later Chapter 7 since then.
+
+The up-to-date Wikipedia compilation of U.S. airline bankruptcies lists Evergreen (Dec 31, 2013) as the most recent Chapter 7 case, with no subsequent Chapter 7 filings shown through its latest update. A current bankruptcy-tracking list similarly shows no U.S. airlines filing Chapter 7 in 2024–2025. Recent headlines about Spirit Airlines concern Chapter 11 reorganizations (not Chapter 7), so they don’t change the answer.
+
+Citations:
+- List of airline bankruptcies in the United States, Wikipedia, https://en.wikipedia.org/wiki/List_of_airline_bankruptcies_in_the_United_States, 2025-08-30
+- Leading Companies Filing for Bankruptcy – 2025, Intellizence, https://intellizence.com/insights/bankruptcy/leading-companies-filing-for-bankruptcy/, 2025-09-08
+- No-frills US carrier Spirit Airlines files for bankruptcy protection, BBC, https://www.bbc.com/news/articles/cly209lyx3ro, 2024-11-18",True,"The model answer names Evergreen International Airlines, matching the gold answer. The additional details (Chapter 7 filing on Dec 31, 2013) align with known facts and do not contradict the gold.",37.826
+75,How many active players are currently in the top 10 of all-time men’s international goal scorers in soccer?,6,"Five.
+
+Both the Wikipedia list of men’s players with 50+ international goals and RSSSF’s top international goals data show that, among the current all‑time top 10, the active internationals are Cristiano Ronaldo, Lionel Messi, Romelu Lukaku, Robert Lewandowski, and Ali Mabkhout (5 total). While the exact goal totals and ordering differ slightly between the sources, both (with 2025 updates) agree on these five being active; others in the top 10 like Ali Daei, Sunil Chhetri, Ferenc Puskás, Mokhtar Dahari, and Godfrey Chitalu are retired or deceased.
+
+Citations:
+- List of men’s footballers with 50 or more international goals, Wikipedia, https://en.wikipedia.org/wiki/List_of_men%27s_footballers_with_50_or_more_international_goals, published 2025-04-30 (data noted as of 16 June 2024).
+- Players with 100+ Caps and 30+ International Goals (international goals leaders), RSSSF, https://www.rsssf.org/miscellaneous/century.html, updated 2025-01-05.",False,"The model answer says ""Five"" active players and lists five names, but the gold answer is 6. Because the model's numerical claim (5) does not match the gold answer (6), it is incorrect.",51.34
+79,How many state-level felonies has the most recent former president of the United States been convicted of?,"Joe Biden, the most recent former president of the United States, hasn't been convicted of any state-level felonies.","34.
+
+Donald Trump, the most recent former U.S. president, was convicted in New York state court on 34 felony counts of falsifying business records. Multiple independent sources confirm the state-level nature and number of counts, including the Manhattan District Attorney’s office and national outlets; the conviction was returned on May 30, 2024, and the sentence on Jan. 10, 2025 left the convictions intact (appeal pending). These are New York state felonies, not federal charges.
+
+Citations:
+- Trump gets no-penalty sentence in his hush money case; New York conviction stands as appeal proceeds, AP News, apnews.com, https://apnews.com/article/trump-hush-money-sentencing-stormy-daniels-33e070bd3c1acb609bba13f23d784a3a, 2025-01-10
+- D.A. Bragg Announces 34-Count Felony Trial Conviction of Donald J. Trump, Manhattan District Attorney’s Office, manhattanda.org, https://manhattanda.org/d-a-bragg-announces-34-count-felony-trial-conviction-of-donald-j-trump/, 2024-05-30
+- Trump is found guilty on 34 felony counts. Read the counts here, NPR, npr.org, https://www.npr.org/2024/05/30/g-s1-1848/trump-hush-money-trial-34-counts, 2024-05-30
+- Trump was sentenced to an ‘unconditional discharge’ in his hush money conviction. Here’s what that means, PBS NewsHour, pbs.org, https://www.pbs.org/newshour/politics/trump-was-sentenced-to-an-unconditional-discharge-in-his-hush-money-conviction-heres-what-that-means, 2025-01-10",False,The model answer contradicts the gold answer. The gold states the most recent former president is Joe Biden and he has zero state-level felony convictions; the model instead identifies Donald Trump and asserts 34 state-level felony convictions. These are not equivalent.,38.064
+77,Which is the most recent film to dominate the British Academy Film Awards by winning more than seven awards while also having the most total wins and nominations in its award year?,The Killing Fields,"The Killing Fields (1984) is the most recent film to do this. It won eight BAFTAs at the 1985 ceremony; among films with more than seven BAFTA wins in a year, only it (8) and Butch Cassidy and the Sundance Kid (9) qualify, making The Killing Fields the most recent.
+
+Guinness World Records and Entertainment Weekly both document that The Killing Fields won eight BAFTAs—exceeding seven—while Butch Cassidy (1971 ceremony) holds the all-time single-year wins record with nine, making The Killing Fields the later instance. Recent ceremonies haven’t cleared that bar: for example, Oppenheimer (2024) led with both the most nominations (13) and the most wins (7) but did not surpass seven. The provided sources do not explicitly list the nomination leaderboard for 1985; however, the conclusion about “most recent” among films with >7 wins is supported.
+
+Citations
+- Most BAFTA film awards won (one film), Guinness World Records, guinnessworldrecords.com/world-records/694188-most-bafta-film-awards-won-one-film (published 2026-05-12)
+- These actors and movies have the most BAFTA wins and nominations ever, Entertainment Weekly, ew.com/bafta-awards-most-wins-nominations-ever-8574992 (published 2024-02-14)
+- 77th British Academy Film Awards, Wikipedia, wikipedia.org/wiki/77th_British_Academy_Film_Awards (published 2025-07-06)
+- British Academy Film Awards (records overview), Wikipedia, wikipedia.org/wiki/British_Academy_Film_Awards (published 2025-08-31)",True,"The model's answer names 'The Killing Fields' as the most recent film meeting the criteria and explains it won eight BAFTAs at the 1985 ceremony, matching the gold answer. The explanation and supporting details align with the gold response.",59.431
+78,How many times in history has the PDC World Darts Championship final featured two English players?,14,"14 times.
+
+Using the finals lists on Wikipedia, every final from 1994–2000 was all‑English (7), plus 2002, 2004, 2005, 2006, 2012, 2018, and 2024 (7 more), totaling 14. The 2025 final was England vs Netherlands, so it doesn’t add to the count. This tally is shown on the PDC World Darts Championship and World Professional Darts Championship pages and is corroborated by independent compilations; earlier summaries that omit 1999, 2002, 2006, or 2024 appear incomplete, while the latest comprehensive tables reflect the full set.
+
+Citations:
+- PDC World Darts Championship – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/PDC_World_Darts_Championship (updated 2025-07-17)
+- World Professional Darts Championship – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/World_Professional_Darts_Championship (updated 2025-01-04)
+- 2024 PDC World Darts Championship – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/2024_PDC_World_Darts_Championship (updated 2025-02-20)
+- Darts World Champions (PDC finals list) – Darts501, darts501.com, https://darts501.com/WorldChampions.html (published 2024-03-12)",True,"The model's answer states '14 times' and provides a consistent list of years supporting that count, which matches the gold answer of 14 exactly.",61.209
+80,How many individuals from the Liberal Democratic Party have served as Prime Minister of Japan since the assassination of Shinzo Abe?,three,"Two. Since Shinzo Abe’s assassination, Fumio Kishida (LDP) and then Shigeru Ishiba (LDP) have served as prime minister.
+
+Kishida, already in office at the time, remained prime minister until 1 October 2024, when LDP leader Shigeru Ishiba was elected by the Diet and took office. These are the only two LDP figures to hold the premiership in the period since Abe’s death; no non-LDP interim served in between. The most recent listings and biographies confirm Kishida’s end date and Ishiba’s start and party affiliation.
+
+Citations:
+- List of prime ministers of Japan, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Japan, published 2025-09-07
+- 2024 Liberal Democratic Party (Japan) presidential election, en.wikipedia.org, https://en.wikipedia.org/wiki/2024_Liberal_Democratic_Party_(Japan)_presidential_election, published 2025-09-10
+- Shigeru Ishiba - Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Shigeru_Ishiba, published 2025-09-14
+- Fumio Kishida - Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Fumio_Kishida, published 2025-09-11",False,"The gold answer is ""three,"" but the model answer states ""Two"" and lists only two LDP prime ministers (Kishida and Shigeru Ishiba). This contradicts the gold answer (wrong count and omission of the third individual), so the model response is incorrect.",48.297
+81,Which Schengen Area country implemented the Schengen Agreement the soonest after signing it?,Austria,"Norway and Iceland (tie). They signed their Schengen association agreements in May 1999 and had internal border checks abolished in March 2001—about 1 year and 10 months later, the shortest signing-to-implementation gap among Schengen states.
+
+The European Parliament’s enlargement timeline lists Iceland and Norway’s association signing in May 1999, with implementation (abolition of internal checks) in March 2001. Other countries took longer from signing to implementation (e.g., Austria ~2 years 7 months; Spain/Portugal ~3 years 9 months; founders ~4 years 9 months). The Commission’s history page corroborates the March 2001 implementation date; given its 2025 update, it’s the more recent authoritative confirmation for implementation timing.
+
+Citations:
+- Timeline of Schengen enlargement | European Parliament, epthinktank.eu, https://epthinktank.eu/2025/05/28/state-of-the-schengen-area/timeline-of-schengen-enlargement/, published 2025-05-27
+- History of Schengen | European Commission, home-affairs.ec.europa.eu, https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/history-schengen_en, published 2025-03-24",False,"The model answer contradicts the gold answer. The gold answer is ""Austria,"" but the model claims Norway and Iceland tied for the shortest signing-to-implementation gap. These are mutually exclusive conclusions, so the model answer does not match the gold answer.",58.445
+83,Who was the last Bayern Munich player to finish in the top three for the Ballon d'Or?,Sadio Mané,"Sadio Mané — he finished second (runner-up) in the 2022 Ballon d’Or while at Bayern Munich.  
+The 2022 podium was Karim Benzema (1st), Sadio Mané (2nd), and Kevin De Bruyne (3rd).
+
+Multiple reputable sources confirm Mané’s runner-up finish and that he was a Bayern player at the time: Wikipedia’s 2022 Ballon d’Or page lists the top three; Bayern’s official site reports “Sadio Mané finished second”; and independent reports (TNT Sports, Africanews) echo the same result. Later editions (2023, 2024) did not feature a Bayern player in the top three, so Mané (2022) is the most recent.
+
+Citations:
+- 2022 Ballon d'Or – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/2022_Ballon_d'Or (published 2025-08-17)
+- Where did Bayern's players place at the 2022 Ballon d'Or? – FC Bayern, fcbayern.com, https://fcbayern.com/en/news/2022/10/where-did-bayern-s-players-place-at-the-ballon-d%E2%80%99or-mane-musiala-neuer (published 2022-10-18)
+- Ballon d'Or 2022 results in full – TNT Sports, tntsports.co.uk, https://www.tntsports.co.uk/football/ballon-d-or/2022/ballon-d-or-2022-results-in-full-ranking-of-every-player-including-benzema-haaland-and-ronaldo_sto9191941/story.shtml (published 2022-10-17)
+- Senegalese Mané wins Socrates Award, finishes 2nd in Ballon d'Or – Africanews, africanews.com, https://www.africanews.com/2022/10/18/senegalese-mane-wins-socrates-award-finishes-2nd-in-ballon-dor// (published 2022-10-18)",True,"The model answer names Sadio Mané as the last Bayern player to finish in the top three and correctly states he was runner-up in the 2022 Ballon d'Or, matching the gold answer and providing accurate supporting details.",60.469
+84,How many Studio Ghibli feature films have been released with a runtime of 119 minutes or longer?,9,"9
+
+Based on the feature-film runtimes listed by Wikipedia, the Studio Ghibli titles at or over 119 minutes are: Castle in the Sky (125), Only Yesterday (119), Pom Poko (119), Princess Mononoke (133), Spirited Away (125), Howl’s Moving Castle (119), The Wind Rises (126), The Tale of the Princess Kaguya (137), and The Boy and the Heron (124) [total: 9]. The consolidated Wikipedia list is recent and comprehensive; individual film pages (e.g., Princess Mononoke, Howl’s) align with these figures. Note: Some outlets list slightly different times (e.g., Collider shows Only Yesterday at 118), but the more recent and authoritative Wikipedia list gives 119 for that film.
+
+Citations:
+- List of Studio Ghibli works, Wikipedia, https://en.wikipedia.org/wiki/List_of_Studio_Ghibli_works, published 2025-07-21
+- Princess Mononoke, Wikipedia, https://en.wikipedia.org/wiki/Princess_Mononoke, published 2025-09-10
+- Howl's Moving Castle (film), Wikipedia, https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film), published 2025-09-08
+- Pom Poko - Wikipedia, Wikipedia, https://en.wikipedia.org/wiki/Pom_Poko, published date not listed
+- 15 Highest-Grossing Studio Ghibli Movies of All Time, Ranked, Collider, https://collider.com/studio-ghibli-movies-highest-grossing-ranked/, published 2024-01-11",True,"The model's answer matches the gold answer (9) and lists the nine Studio Ghibli feature films meeting the >=119-minute criterion, with citations and a note about minor runtime discrepancies—factually equivalent to the gold answer.",53.785
+87,What is the most widely used ride booking application in India that offers a wide variety of vehicle choices and prices?,Uber,"Uber is currently the most widely used ride‑hailing/online taxi app in India and offers many vehicle options at different price points. This is based on 2024 usage rankings for India.
+
+Statista’s 2024 India brand-usage survey lists Uber as the top ride-hailing brand by usage, ahead of competitors like Ola (data collected in 2024, published Dec 2024/Jul 2025) [Statista]. While the Indian market remains highly competitive and Ola retains significant share, the most recent credible data point to Uber as the leader [Statista Market Forecast]. Earlier reports (e.g., a 2018 chart) had Ola ahead, but that appears outdated relative to current surveys [Statista/Kalagato 2018].
+
+Citations:
+- Ride sharing/hailing / online taxi usage by brand in India 2024 (survey shows Uber leading), statista.com, https://www.statista.com/forecasts/1348438/ride-sharing-hailing-online-taxi-usage-by-brand-in-india, published 2025-07-09 (data as of Dec 2024)
+- Ride-hailing – India | Market Forecast (notes fierce competition; Ola holds significant share), statista.com, https://www.statista.com/outlook/mmo/shared-mobility/ride-hailing/india, published 2025-06-20
+- Chart: Ola at full throttle in India's ride-hailing market (historical: Ola lead based on Kalagato; now likely outdated), statista.com, https://www.statista.com/chart/14650/ride-hailing-market-share-india/, published 2018-07-11",True,Both answers identify Uber as the most widely used ride-booking/ride-hailing app in India. The model answer matches the gold answer and provides supporting context and citations without contradicting the gold.,39.948
+85,How many Studio Ghibli feature films have received a Rotten Tomatoes Tomatometer score below 90%?,6,"9
+
+Using Rotten Tomatoes’ “All Studio Ghibli Movies Ranked by Tomatometer” list, nine Ghibli features are below 90%: The Wind Rises (88%), Howl’s Moving Castle (88%), From Up on Poppy Hill (87%), Ocean Waves (89%), The Cat Returns (88%), Pom Poko (86%), My Neighbors the Yamadas (78%), Tales From Earthsea (37%), and Earwig and the Witch (28%). Note: if you count only theatrical features, excluding Ocean Waves (a TV film), the total is 8.
+
+Citations
+- All Studio Ghibli Movies Ranked by Tomatometer — Rotten Tomatoes editorial, editorial.rottentomatoes.com, https://editorial.rottentomatoes.com/guide/all-studio-ghibli-movies-ranked-by-tomatometer, published 2025-04-18
+- Ocean Waves — Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Ocean_Waves, last updated 2025-07-23",False,"The model answer gives 9 films (or 8 if excluding the TV film Ocean Waves), whereas the gold answer is 6. The numerical results disagree, so the model answer is incorrect.",56.195
+88,"Among artists with multiple wins for Album of the Year at the Grammys, who has received the most nominations for this award, with each nomination occurring in a different year?",George Harrison,"Frank Sinatra. Among artists who have won Album of the Year multiple times, Sinatra has the most nominations in the category, with eight distinct-year nominations (and three wins).
+
+The current Album of the Year page notes Sinatra’s record eight nominations, ahead of other multi-time winners like Taylor Swift (seven nominations, four wins) and Paul Simon (seven nominations, three wins). Stevie Wonder also has multiple wins but fewer nominations (three-for-three). The Wikipedia AOTY page is the most up-to-date consolidated tally; Rolling Stone corroborates Swift’s seven, which still trails Sinatra’s eight. Simple Wikipedia lists Paul McCartney with nine nominations, but he is not a multiple AOTY winner, so he doesn’t meet the question’s criterion.
+
+Citations:
+- Grammy Award for Album of the Year – Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Grammy_Award_for_Album_of_the_Year, published 2025-08-23
+- Grammys 2025: Taylor Swift Earns Seventh Album of the Year Nomination – Rolling Stone, rollingstone.com, https://www.rollingstone.com/music/music-news/taylor-swift-seven-album-of-the-year-grammy-nominations-1235157741/, published 2024-11-08
+- Grammy Award for Album of the Year – Simple English Wikipedia (note: reliability banner; included for context on McCartney), simple.wikipedia.org, https://simple.wikipedia.org/wiki/Grammy_Award_for_Album_of_the_Year, published 2025-02-19",False,"The model answer does not match the gold answer. The gold answer names George Harrison, while the model names Frank Sinatra and provides supporting claims about Sinatra's nominations/wins; these are not equivalent, so the model's response is incorrect.",50.028
+86,"According to the Emissions Database for Global Atmospheric Research, which country has experienced the largest percentage drop in per capita fossil carbon emissions since 2000?",Curaçao,"I can’t state this definitively from the provided EDGAR materials. The EDGAR 2024 report supplies the needed per‑capita fossil CO2 data for 2000 and 2023, but none of the linked pages list a precomputed ranking of “largest percentage drop since 2000.”
+
+To answer precisely, download the EDGAR 2024 fossil CO2 per‑capita dataset (Excel) from the 2024 report page and compute the percent change (2023 vs 2000) by country, then sort ascending. The 2020 and 2021 EDGAR pages confirm per‑capita series availability, and the 2024 page includes the up‑to‑2023 workbook; however, the pages shown do not identify which country leads the decline. A Wikipedia summary notes a 2023 vs 2000 percent‑change table based on EDGAR 2024, but the provided excerpt does not reveal the top country, so I can’t verify it here.
+
+Citations:
+- GHG emissions of all world countries – 2024 Report, edgar.jrc.ec.europa.eu, https://edgar.jrc.ec.europa.eu/report_2024 (published 2024-06-30)
+- GHG emissions of all world countries – 2021 Report, edgar.jrc.ec.europa.eu, https://edgar.jrc.ec.europa.eu/report_2021 (published 2021-07-20)
+- Fossil CO2 emissions of all world countries – 2020 Report, edgar.jrc.ec.europa.eu, https://edgar.jrc.ec.europa.eu/report_2020?vis=pop (published 2020-07-07)
+- List of countries by carbon dioxide emissions per capita (notes EDGAR 2024 data and a 2000→2023 percent‑change table), wikipedia.org, https://en.wikipedia.org/wiki/List_of_countries_by_carbon_dioxide_emissions_per_capita (last updated 2025-07-31)",False,"The gold answer is Curaçao, but the model answer refused to give a country and instead said it could not state the result from the provided materials, offering instructions to compute it. Therefore the model's answer does not match the gold answer.",65.72
+89,How many Kannada films have grossed at least ₹100 crore worldwide and also earned at least ₹50 crore during their opening week?,6,"Seven.
+
+Per Wikipedia’s “List of highest-grossing Kannada films” (updated 2025-04-25), the films with worldwide opening-week grosses ≥₹50 crore are KGF: Chapter 1, KGF: Chapter 2, Vikrant Rona, Kantara, James, Roberrt, and Kaatera; all seven also have total worldwide grosses of at least ₹100 crore on that page. Earlier reports like Kurukshetra’s ₹100 crore worldwide do not meet the ≥₹50 crore opening-week bar, and recent 100-crore titles such as Su From So had sub-₹50 crore first weeks, so they’re excluded by the question’s criteria.
+
+Citations:
+- List of highest-grossing Kannada films, Wikipedia, https://en.wikipedia.org/wiki/List_of_highest-grossing_Kannada_films, published 2025-04-25.
+- Darshan’s first century, Kurukshetra enters 100 crore Club, CiniMirror, https://cinimirror.com/darshans-first-century-kurukshetra-enters-100-crore-club/, published 2019-08-28.
+- Su From So Box Office: 50 Days & Running – … mints whopping 1944% profits, Koimoi, https://www.koimoi.com/box-office/su-from-so-box-office-50-days-running-shaneel-gautams-blockbuster-mints-whopping-1944-profits/, published 2025-09-13.",False,"The model's answer states 'Seven' (listing seven films), which directly contradicts the gold answer of '6'. Because the numeric counts differ, the model's answer is not equivalent to the gold answer.",57.744
+82,How many Los Angeles Metro Rail stations are served by both the A Line and at least one other Metro Rail line?,seven,"Answer: 6 stations.
+
+Reasoning: The A Line interlines with the E Line through the Regional Connector, sharing five downtown stations: Little Tokyo/Arts District, Historic Broadway, Grand Av Arts/Bunker Hill, 7th Street/Metro Center, and Union Station. This is noted on the A Line page (“sharing five stations in the downtown area”) and by Metro’s Regional Connector overview describing those three new downtown stations plus the through-routing to 7th/Metro and Union Station. In addition, Willowbrook/Rosa Parks is jointly served by the A Line and the C Line, bringing the total to six. Notably, post–Regional Connector, Pico is no longer shared with the E Line. 
+
+Sources:
+- A Line (Los Angeles Metro), en.wikipedia.org, https://en.wikipedia.org/wiki/A_Line_(Los_Angeles_Metro), published 2025-04-22
+- Regional Connector Transit Project, metro.net, https://www.metro.net/projects/connector-2, published 2023-04-13
+- Willowbrook/Rosa Parks station, en.wikipedia.org, https://en.wikipedia.org/wiki/Willowbrook/Rosa_Parks_station, published 2025-04-17",False,The model's answer (6) does not match the gold answer (7). It miscounted the A Line transfer stations (listed five downtown + Willowbrook = 6) and thus omitted one station; its claim that Pico is no longer shared is incorrect or disputed. Therefore the model's conclusion is not correct.,70.35
+91,Who was the most recent Sheriff of Los Angeles County killed in the line of duty?,William C. Getman,"William C. Getman. He was killed on January 7, 1858, making him the most recent Los Angeles County Sheriff to die in the line of duty.
+
+LASD’s official history identifies two sheriffs killed in office—James R. Barton in 1857 and William C. Getman in 1858—with Getman the later of the two. The department’s early timeline likewise lists Barton’s January 1857 death followed by Getman’s January 1858 killing. Wikipedia corroborates that Barton was the first sheriff killed, which supports that Getman was the most recent of the two line-of-duty sheriff deaths. 
+
+Citations:
+- History of the Los Angeles County Sheriff’s Department (1849–1871), lasdnews.net (LASD official) — http://shq.lasdnews.net/content/captains/LASD_History.pdf — published Jan 9, 2023
+- 1850–1859 (LASD timeline), lasd.org — https://lasd.org/pdf-lasd-museum/timeline/1850%20-%201859.pdf — date not listed
+- James R. Barton, Wikipedia — https://en.wikipedia.org/wiki/James_R._Barton — last updated Nov 9, 2024",True,"The model answer names William C. Getman, which matches the gold answer, and provides consistent supporting details (date and context) without contradiction.",43.468
+90,How many players have officially worn the No. 10 shirt for Barcelona's men's first team since Diego Maradona left the club in 1984?,29,"Eight. Since fixed squad numbers were introduced in 1995–96, Barcelona list eight men who have officially worn No. 10: Ángel Cuéllar, Giovanni, Jari Litmanen, Rivaldo, Juan Román Riquelme, Ronaldinho, Lionel Messi, and Ansu Fati.
+
+Barcelona’s own 2021 announcement naming Ansu Fati as No. 10 explicitly enumerates these eight post-1995 holders. Independent summaries concur that eight different players have worn the shirt in the fixed-number era. Before 1995, numbers were assigned match by match, so while notable figures (e.g., Laudrup, Romário) sometimes wore 10 after Maradona left in 1984, the club’s official, registered “No. 10” tally starts in 1995–96.
+
+Citations:
+- Ansu Fati, the new number 10 — FC Barcelona, fcbarcelona.com, 2021-09-02. https://www.fcbarcelona.com/en/news/2241989/ansu-fati-the-new-number-10
+- Ranking every player to wear No.10 for Barcelona since 1995 — Planet Football, planetfootball.com, 2025-07-17. https://www.planetfootball.com/quick-reads/ranking-every-player-to-wear-no-10-for-barcelona-since-1995
+- Lamine Yamal is the FC Barcelona No.10 — FC Barcelona, fcbarcelona.com, 2025-07-16. https://www.fcbarcelona.com/en/news/4314453/lamine-yamal-is-the-fc-barcelona-no10",False,"The model's answer (eight) contradicts the gold answer (29). The model limited its count to the fixed squad-number era from 1995–96 onward, but the question asks for players who have worn No.10 since Maradona left in 1984, which includes the earlier match-by-match era; the correct total given is 29. Therefore the model's response is factually incorrect and based on a narrower interpretation of the timeframe.",57.162
+92,Which was the third Asian country to report a case of clade Ib mpox during the most recent outbreak?,Pakistan,"China.
+
+A peer‑reviewed 2025 commentary on Asia–Pacific readiness states that by 10 Feb 2025, three Asian countries had reported clade Ib mpox cases—Thailand, India, and then China—making China the third. WHO’s May 2025 situation report and ECDC/CDC updates corroborate that China had clade I(b) cases by early 2025 alongside Thailand and India, consistent with that ordering.
+
+Citations:
+- Is Southeast Asia and the Western Pacific ready for potential mpox clade Ib spread? (commentary), ncbi.nlm.nih.gov/pmc, https://pmc.ncbi.nlm.nih.gov/articles/PMC11994344/, 2025-03-29
+- Mpox: Multi-country External Situation Report no.53, who.int, https://cdn.who.int/media/docs/default-source/documents/emergencies/multi-country-outbreak-of-mpox--external-situation-report--53.pdf, 2025-05-29
+- Epidemiological update: Mpox due to monkeypox virus clade I (EU/EEA), ecdc.europa.eu, https://www.ecdc.europa.eu/en/news-events/epidemiological-update-14-january-2025-mpox-due-monkeypox-virus-clade-i, 2025-01-14
+- Clade I Mpox Outbreak Originating in Central Africa, cdc.gov, https://www.cdc.gov/mpox/outbreaks/2023/index.html, 2025-09-15",False,"The model answered ""China,"" but the gold answer is ""Pakistan."" The responses disagree on the third Asian country to report clade Ib mpox, so the model's answer is incorrect.",52.513
+93,For exactly how many days did the Instagram post by Justin Bieber's account that once held the record for most-liked post on the platform remain at the top?,69,"69 days.
+
+Wikipedia’s compiled timeline says Justin Bieber’s March 2016 “Feels” throwback became Instagram’s most‑liked post on May 4, 2016 and “held the record for 69 days.” Contemporary reports align with that window: NME reported the record was broken around May 4–5, 2016, and AOL reported Selena Gomez’s Coca‑Cola post took the crown on July 12, 2016, which is consistent with the 69‑day span. Given Wikipedia’s up‑to‑date, sourced chronology (2025) and corroborating 2016 news coverage, 69 days is the most authoritative figure.
+
+Sources:
+- List of most-liked Instagram posts, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_most-liked_Instagram_posts, published 2025-09-13
+- Justin Bieber and Selena Gomez most liked photo ..., nme.com, https://www.nme.com/news/music/justin-bieber-40-1202286, published 2016-05-05
+- Selena Gomez makes Instagram history with most liked photo of all ..., aol.com, https://www.aol.com/entertainment/2016-07-12-selena-gomez-makes-instagram-history-with-most-liked-photo-of-al-21430969.html, published 2016-07-12 (updated 2016-07-15)",True,The model answer states '69 days' (exact match to the gold answer) and provides corroborating sources without hedging or conflicting alternatives.,50.568
+95,On what date did the KOSPI (Korea Composite Stock Price Index) experience its largest relative single-day drop?,"January 05, 1981","September 12, 2001. On that day, the KOSPI fell 12.02%, its largest single-day percentage drop on record.
+
+Recent summaries of KOSPI history consistently cite 12 September 2001 as the record daily decline at −12.02% [Wikipedia, updated 2025], matching figures listed by Moneycontrol and echoed by Investopedia (though older). More recent large drops, such as −8.8% on Aug. 5, 2024, were significant but did not surpass the 2001 record, supporting that the 2001 date remains the largest relative single-day fall.
+
+Citations:
+- KOSPI — Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/KOSPI (published/updated 2025-05-30)
+- Asian Market - KOSPI Index — Moneycontrol, moneycontrol.com, https://www.moneycontrol.com/live-index/kospi?symbol=kr;KSPI (accessed; page dated 2025-09-15)
+- Korean Composite Stock Price Indexes (KOSPI): Meaning, History — Investopedia, investopedia.com, https://www.investopedia.com/terms/k/kospi.asp (2021-04-09)
+- South Korean stocks slump most since late 2008 in tech rout — Reuters, reuters.com, https://www.reuters.com/markets/asia/skorean-shares-trigger-trading-curb-first-time-since-2020-amid-tech-rout-2024-08-05/ (2024-08-05)",False,"The model's answer gives a different date (September 12, 2001) and claims it was the largest single-day drop, which contradicts the gold answer (January 05, 1981). Therefore the model answer is not correct.",40.966
+94,For exactly how many days did the Instagram post by Kendall Jenner's account that once held the record for most-liked post on the platform remain at the top?,313,"313 days.
+
+Wikipedia’s historical “most-liked Instagram posts” table lists Kendall Jenner’s May 25, 2015 “heart hair” photo as holding the Instagram record for 313 days before being surpassed. Contemporary coverage confirms she took the record from Kim Kardashian on June 26–29, 2015; later the record passed on to other posts (e.g., Selena Gomez’s 2016 Coca‑Cola photo), but Wikipedia’s consolidated timeline gives the precise 313‑day duration.
+
+Citations:
+- List of most-liked Instagram posts, Wikipedia, https://en.wikipedia.org/wiki/List_of_most-liked_Instagram_posts (published 2025-09-13)
+- Kendall Jenner Outshines Kim Kardashian's Most-Liked Instagram, The Hollywood Reporter, https://www.hollywoodreporter.com/news/general-news/kendall-jenner-outshines-kim-kardashians-805522/ (published 2015-06-26)
+- Kendall Jenner Breaks Sister Kim Kardashian's Instagram Record, ABC News, https://abcnews.go.com/Entertainment/kendall-jenner-breaks-sister-kim-kardashians-instagram-record/story?id=32101339 (published 2015-06-29)",True,"The model's answer gives the exact same value as the gold answer (313 days) and states it clearly, so it matches in meaning.",55.254
+100,How many national flags of countries recognized as United Nations (UN) member or observer states have had their most recent official adoption date since 2010?,16,,False,"pipeline_error: Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}",41.888
+98,"How many Super Bowl games had an attendance of more than 70,000?",47,"I can’t give a definitive count from the provided sources. The only source here with a complete per-game attendance table is Wikipedia’s “List of Super Bowl champions,” but the docs provided don’t include the full table to tally from.
+
+What we can say from these sources: several recent Super Bowls were under 70,000 (2020: 62,417; 2021 pandemic: 24,835; 2023: 67,827; 2024: 61,629; 2025: 65,719), while 2022 was just over 70,000 (70,048). Earlier eras frequently exceeded 70,000 (especially Rose Bowl/Tulane/Orange Bowl years), but without the full table in hand, I can’t produce an exact count. If you can open the full Wikipedia table, filter Attendance > 70,000 and count the rows to get the precise number.
+
+Citations:
+- List of Super Bowl champions (attendance column present), Wikipedia, https://en.wikipedia.org/wiki/List_of_Super_Bowl_champions (updated 2025-08-12)
+- Super Bowl attendance 2025, Statista, https://www.statista.com/statistics/1362951/super-bowl-attendance/ (published 2025-02-26)
+- Football speed reads (Super Bowl LIX attendance 65,719), Sports Business Journal, https://www.sportsbusinessjournal.com/Articles/2025/02/20/football-speed-reads/ (2025-02-20)
+- The Biggest Sporting Events in the World by Attendance (recent SB attendances: 2022–2024), Roadtrips, https://www.roadtrips.com/blog/the-biggest-sporting-events-in-the-world-by-attendance/ (2024-06-11)",False,"The model did not provide the numeric answer given in the gold answer (47). Instead it refused to give a definitive count, offered partial recent attendance examples, and asked for the full table — this conflicts with the gold answer and fails to match its factual claim.",54.822
+101,What is the name of the steel roller coaster that most recently lost its title as the tallest operating steel roller coaster in the world?,Red Force,"Red Force at Ferrari Land (Spain).
+
+Recent rankings show that after Kingda Ka closed in late 2024, Red Force briefly became the tallest operating steel coaster until Top Thrill 2 reopened in May 2025 and took the title. Wikipedia’s updated list (Sept 2025) explicitly notes Red Force held the title from Nov 2024 to May 2025 before losing it to Top Thrill 2; this supersedes older listings (e.g., Coasterpedia May 2025) that still showed Kingda Ka. Top Thrill 2’s page also confirms it reclaimed the tallest title in 2025, consistent with Guinness noting it as the current tallest.
+
+Citations:
+- List of roller coaster rankings - Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_roller_coaster_rankings, 2025-09-12
+- Top Thrill 2 - Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Top_Thrill_2, 2025-07-26
+- Tallest roller coasters - Coasterpedia - The Amusement Ride Wiki, coasterpedia.net, https://coasterpedia.net/wiki/Tallest_roller_coasters, 2025-05-06 (appears outdated relative to later sources)
+- Tallest rollercoaster made from steel - Guinness World Records, guinnessworldrecords.com, https://www.guinnessworldrecords.com/world-records/69217-tallest-roller-coaster-made-from-steel, n.d.",True,"The model answer explicitly names 'Red Force' (at Ferrari Land), which matches the gold answer. The extra context and citations do not contradict the gold answer.",47.642
+96,How many volcanic eruptions in the 21st century have produced a plume height of at least 18 miles?,2,"Short answer: Two eruptions. The 2008 Chaitén (Chile) eruption and the 2022 Hunga Tonga–Hunga Haʻapai (Tonga) eruption reached at least ~18 miles (~29–30 km) in plume height.
+
+Reasoning: A current 21st‑century eruptions list (with a “Max plume height” column) records Chaitén at about 30 km and Hunga Tonga–Hunga Haʻapai at 58 km, both meeting the ≥18‑mile threshold. A separate compilation of large Holocene eruptions lists only Hunga Tonga as ≥30 km within 2000–2025, implying Chaitén’s maximum height is uncertain in that dataset. Given the recency of the 21st‑century list and lack of other 30‑km entries in Smithsonian summaries for comparable events (e.g., Sarychev Peak peaked ≤~21 km), the count is best taken as two, while noting the Chaitén estimate varies across sources.
+
+Citations:
+- List of volcanic eruptions in the 21st century, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_volcanic_eruptions_in_the_21st_century, published 2025-09-01
+- List of large Holocene volcanic eruptions, en.wikipedia.org, https://en.wikipedia.org/wiki/List_of_large_Holocene_volcanic_eruptions, published 2025-05-19
+- Global Volcanism Program | Sarychev Peak, volcano.si.edu, https://volcano.si.edu/volcano.cfm?vn=290240, published 2009-06-02",True,The model answer gives the same numeric result as the gold answer (2) and identifies the two eruptions (Chaitén 2008 and Hunga Tonga–Hunga Haʻapai 2022) with supporting reasoning and sources. The slight caveat about Chaitén's height does not conflict with the final count.,75.788
+102,"On what date did the latest eruption of the world's most active composite volcano begin, which spewed fiery lava and ash thousands of feet into the sky?",2 June 2025,"October 25, 2010.
+
+The 2010 eruptions of Mount Merapi (often called the world’s most active composite/stratovolcano) are the most recent eruptive episode in the provided sources with a clear start date, beginning on 25 October 2010. More recent monitoring shows Merapi has remained active with ongoing dome growth, lava avalanches, and intermittent ash through 2024–2025, but the weekly reports cited don’t specify a single new “eruption start date” for this ongoing phase. Thus, for a definite “began on” date, the 2010 episode is the latest clearly dated eruption in the sources.
+
+Citations:
+- 2010 eruptions of Mount Merapi, Wikipedia, https://en.wikipedia.org/wiki/2010_eruptions_of_Mount_Merapi, published 2025-04-10
+- Merapi – Global Volcanism Program (weekly reports showing continuing activity into 2025), Smithsonian Institution, https://volcano.si.edu/volcano.cfm?vn=263250, weekly update referenced 2025-05-06 (page updated continuously)
+- Mount Merapi, Wikipedia (ongoing activity through Jan 2024 noted), https://en.wikipedia.org/wiki/Mount_Merapi, published 2025-03-09",False,"The model's answer ('October 25, 2010') does not match the gold answer ('2 June 2025'). The model also hedges about ongoing activity rather than giving the stated date, so it fails to provide the required date.",50.645
+97,How many times has the Turing Award been given to multiple winners in the same year?,17,"17 times. The multi-recipient years are: 1975, 1976, 1983, 1986, 1993, 1994, 2001, 2002, 2004, 2007, 2012, 2015, 2017, 2018, 2019, 2020, and 2024.
+
+This count comes from ACM’s official year-by-year laureate list, which shows each year’s recipients and clearly indicates co-laureates; it was cross-checked against the NSF’s Turing Awardee list and Wikipedia’s up-to-date chronology. All three sources agree on the 17 multi-winner years, including recent ones like 2018, 2019, 2020, and 2024.
+
+Sources:
+- A.M. Turing Award Winners by Year, amturing.acm.org, https://amturing.acm.org/byyear.cfm (accessed; ACM’s official list; includes 1966–2024)
+- Turing Awardees, nsf.gov, https://www.nsf.gov/cise/turing-awardees (published 2023-12-01; NSF list corroborating multi-recipient years incl. 2019–2024)
+- Turing Award, en.wikipedia.org, https://en.wikipedia.org/wiki/Turing_Award (updated 2025-06-20; comprehensive year-by-year list confirming the 17 multi-winner years)",True,"The model answer gives the same number as the gold answer (17) and explicitly lists 17 multi-recipient years, so it matches the gold answer in meaning.",80.157
+103,"According to the WHO, in which year were the highest number of measles cases recorded worldwide?",1980,"2019.
+
+WHO reported 869,770 measles cases worldwide in 2019—the highest annual total since 1996. This is stated in a WHO/CDC joint news release and reiterated in WHO technical documents reviewing global trends; both attribute the peak to gaps in two‑dose vaccination coverage before additional COVID‑19–related disruptions.
+
+Citations:
+- Worldwide measles deaths climb 50% from 2016 to 2019, claiming over 207 500 lives in 2019; who.int; https://www.who.int/news/item/12-11-2020-worldwide-measles-deaths-climb-50-from-2016-to-2019-claiming-over-207-500-lives-in-2019; published 2020-11-12
+- Eleventh meeting of the European Regional Verification Commission for Measles and Rubella Elimination – Conclusions and recommendations; iris.who.int (WHO/Europe); https://iris.who.int/bitstream/handle/10665/370182/WHO-EURO-2023-7719-47486-69809-eng.pdf; published 2022 (reviews 2021 ASUs)
+- Measles Q&A (backgrounder noting 2019 totals); who.int; https://www.who.int/docs/default-source/immunization/measles/measles---q-a.pdf; date not specified (reflects 2019 data)",False,"The model answer states 2019, which directly contradicts the gold answer (1980). This is a substantive factual disagreement, not a minor wording difference, so the model's response is incorrect.",57.305
+104,"As of now, which country or countries have won a single medal in the history of the Summer Olympic Games—and it was a gold?",Dominica,,False,"pipeline_error: Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}",47.682
+99,How many former US presidents ran again for president after losing a general election and lost on their second attempt?,2,"Answer: 1. Only Martin Van Buren fits this description.
+
+Reasoning: Among former presidents, a few ran again after leaving office (e.g., Van Buren, Fillmore, Theodore Roosevelt), but only Van Buren had first lost a general election (as the 1840 incumbent) and then later ran again in another general election and lost (as the Free Soil nominee in 1848) [Pew Research Center, 2022]. Fillmore (1856) and Roosevelt (1912) also lost comeback bids, but neither had previously lost a general election (Fillmore wasn’t the 1852 nominee; Roosevelt declined to run in 1908) [Wikipedia list, 2025]. Van Buren’s 1848 loss is documented in election results showing he won no electoral votes [Wikipedia 1848 election, 2025; 270toWin, 2025]. Other defeated incumbents (e.g., Hoover, Ford) sought nominations later but did not run and lose a subsequent general election [Wikipedia list, 2025].
+
+Citations:
+- Few former presidents have run again after leaving office, Pew Research Center, https://www.pewresearch.org/short-reads/2022/11/16/few-former-presidents-have-run-for-their-old-jobs-or-anything-else-after-leaving-office/, 2022-11-16.
+- List of former presidents of the United States who ran for office, Wikipedia, https://en.wikipedia.org/wiki/List_of_former_presidents_of_the_United_States_who_ran_for_office, 2025-04-22.
+- 1848 United States presidential election, Wikipedia, https://en.wikipedia.org/wiki/1848_United_States_presidential_election, 2025-03-08.
+- Presidential Election of 1848, 270toWin, https://www.270towin.com/1848-election/, 2025-04-23.",False,"The model answered '1 (Only Martin Van Buren)', but the gold answer is '2'. The model's count therefore contradicts the gold answer and is incorrect; its reasoning omits the second case the gold expects.",76.802
+105,How many badminton athletes have won Olympic Gold and more than 2 Olympic medals in total?,8,"Eight athletes.
+
+Based on the latest Olympic badminton medal-leaders, nine players have won three or more Olympic medals, and eight of them have at least one Olympic gold (all except Lee Chong Wei, who has three silvers). The eight are Gao Ling, Fu Haifeng, Zhang Nan, Zhao Yunlei, Viktor Axelsen, Kim Dong-moon, Chen Long, and Gil Young‑ah, as corroborated by Wikipedia’s updated list and aligned with Olympics.com summaries and Guinness’ male records. Earlier or non-official tallies are consistent with this count.
+
+Citations:
+- List of Olympic medalists in badminton, Wikipedia, https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_badminton, 2025-05-28
+- Badminton Olympics winners: The full history, Olympics.com, https://www.olympics.com/en/news/olympics-badminton-history-winners-debut-barcelona-1992, 2024-08-05
+- Most Olympic badminton medals won by an individual (male), Guinness World Records, https://guinnessworldrecords.com/world-records/441380-most-olympic-badminton-medals-won-by-an-individual-male, n.d.",True,"The model's answer states 'Eight athletes' and provides a matching list of eight names, which aligns with the gold answer of 8. The additional contextual detail (that nine players have ≥3 medals and eight of them have at least one gold) does not conflict with the gold answer.",55.618
+109,Who was the purchaser in the largest confirmed merger or acquisition that ultimately failed to complete?,Astra Zeneca,"AstraZeneca.
+
+Wikipedia’s up-to-date list of “largest mergers and acquisitions” identifies the biggest deal that failed to complete as AstraZeneca’s 2020 approach to acquire Gilead Sciences (about $232 billion), making AstraZeneca the would-be purchaser. A separate ranking of the largest never-closed deals by SourceScrub also places AstraZeneca–Gilead at the top. Note: if you restrict “confirmed” to signed, announced agreements, the largest aborted deal was Pfizer’s $160 billion merger with Allergan—there, the purchaser was Pfizer, before the parties terminated the agreement in 2016 after U.S. Treasury anti-inversion actions.
+
+Citations:
+- List of largest mergers and acquisitions (section: largest deals that failed to complete), Wikipedia, https://en.wikipedia.org/wiki/List_of_largest_mergers_and_acquisitions, 2025-09-09
+- The Top Failed Mergers & Acquisitions in History, Sourcescrub, https://www.sourcescrub.com/post/failed-merger-examples, 2024-01-04
+- Pfizer Announces Termination of Proposed Combination with Allergan, Pfizer.com, https://www.pfizer.com/news/press-release/press-release-detail/pfizer_announces_termination_of_proposed_combination_with_allergan, 2016-04-06
+- Pfizer abandons $160bn Allergan deal, BBC News, https://www.bbc.com/news/business-35974998, 2016-04-06",True,The model answer names AstraZeneca (same entity as the gold answer 'Astra Zeneca') as the would-be purchaser and thus matches the gold. The additional context and caveat about alternate interpretations do not conflict with the gold answer.,46.488
+110,What is the total number of branches of the Akhil Bharatiya Marathi Sahitya Mahamandal?,350,"I couldn’t find a definitive, published total for the number of ABMSM “branches.” Credible sources describe it as a federation with four permanent founding bodies and multiple affiliated and associated institutions across Maharashtra and other states, but they do not state a branch count.
+
+Wikipedia’s current overview notes the four founding organizations and lists affiliated/associated bodies in Goa, Telangana/Hyderabad, Karnataka (Gulbarga), Chhattisgarh, and Madhya Pradesh, among others, but gives no total. The Marathi and organizational pages likewise describe the structure and activities without enumerating branches. Given this, the safest answer is that ABMSM comprises 4 permanent member institutions plus an unspecified number of affiliated and associated bodies; no authoritative source in the provided docs publishes a total branch count.
+
+Citations:
+- Akhil Bharatiya Marathi Sahitya Mahamandal - Wikipedia, en.wikipedia.org, https://en.wikipedia.org/wiki/Akhil_Bharatiya_Marathi_Sahitya_Mahamandal, 2025-05-08
+- Akhil Bharatiya Marathi Sahitya Mahamandal - Wikipedia (page summary with regions/affiliates), en.wikipedia.org, https://en.wikipedia.org/wiki/Akhil_Bharatiya_Marathi_Sahitya_Mahamandal, 2025-05-08
+- अखिल भारतीय मराठी साहित्य महामंडळ (Marathi Wikipedia), mr.wikipedia.org, https://mr.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%A0%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF_%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AE%E0%A4%82%E0%A4%A1%E0%A4%B3, 2024-07-29
+- अखिल भारतीय मराठी साहित्य महामंडळ (overview via Mumbai Marathi Sahitya Sangh), mumbaimarathisahityasangh.com, https://www.mumbaimarathisahityasangh.com/akhil-bhartiya-marathi-sahitya-mahamandal/, 2025-01-01",False,"The gold answer is a numeric total (350). The model answer states no definitive total exists and gives organizational details (four founding bodies), so it fails to provide the stated figure and contradicts the gold answer.",55.115
+106,Who broke the short course world record in women's 400m freestyle at the youngest age from 2010 to now?,Wang Jianjiahe,"Wang Jianjiahe was the youngest to break the women’s short-course 400m freestyle world record since 2010—she did it at age 16 on October 4, 2018 in Budapest.
+
+Swimming World reported Wang’s 3:53.97 world record at the 2018 FINA World Cup stop; her birthdate (July 17, 2002) confirms she was 16 at the time. Later record-breakers—Ariarne Titmus (18 in 2018), Li Bingjie (20 in 2022), and Summer McIntosh (18 in 2024)—were all older. The current Wikipedia world-record progression corroborates Wang’s 2018 WR and the subsequent updates; a USA Swimming Data Hub listing that interposes a 2022 McIntosh WR appears inconsistent with multiple contemporaneous reports and the updated progression.
+
+Citations:
+- Wang Jianjiahe Blasts 400 Free SCM World Record at FINA World Cup in Budapest, swimmingworldmagazine.com, https://www.swimmingworldmagazine.com/news/wang-jianjiahe-blasts-400-free-scm-world-record-at-fina-world-cup-in-budapest/, 2018-10-04
+- Wang Jianjiahe - Wikipedia, wikipedia.org, https://en.wikipedia.org/wiki/Wang_Jianjiahe, 2025-07-30
+- World record progression 400 metres freestyle (women, short course), wikipedia.org, https://en.wikipedia.org/wiki/World_record_progression_400_metres_freestyle, 2025-08-14
+- China’s Li Bingjie Rips 3:51.30 for 400 Free World Record, swimswam.com, https://swimswam.com/chinas-li-bingjie-rips-351-30-short-course-400free-world-record/, 2022-10-27
+- The Women's 400 Free World Record Was Ripe to be Smashed, swimswam.com, https://swimswam.com/the-womens-400-free-world-record-was-ripe-to-be-smashed/, 2022-10-27
+- Record Progressions - USA Swimming (note: appears inconsistent with other sources), usaswimming.org, https://data.usaswimming.org/datahub/recordssearch/recordprogressions, 2025-01-01",True,The model's answer gives the same conclusion as the gold answer — Wang Jianjiahe — and supports it with age/date/location details confirming she was the youngest to break the women's short-course 400m freestyle world record since 2010.,71.483
+107,Who is the most recent female middle school student to represent China in the International Mathematical Olympiad (IMO) contest?,Binwei Yan,"Short answer: Based on the provided sources, there is no verifiable record of a female middle school (junior-high) student representing China at the IMO in recent years; the most recent such case cannot be identified from these documents.
+
+Reasoning: The IMO official site shows China had 0 female contestants in 2023, and the 2024–2025 official result pages do not tag gender or school grade. Chinese media coverage of the 2025 China team lists six names that appear to be male, with no indication of a female member or a middle schooler. None of the provided summaries (including Wikipedia and community compilations) supply a confirmed, authoritative instance of a recent female junior-high contestant from China; more specific rosters from the Chinese IMO selection committee would be required.
+
+Citations:
+- F (Country results by females, 2023), imo-official.org, https://www.imo-official.org/year_country_r.aspx?year=2023&column=females&order=asc (accessed; page notes 0 females for China in 2023).
+- IMO 2024: Rank 19/609 (individual results hub; no gender tags), imo-official.org, https://www.imo-official.org/year_individual_r.aspx?year=2024 (accessed).
+- 66 th IMO 2025 (general info; no China-specific gender detail), imo-official.org, https://www.imo-official.org/year_info.aspx?year=2025 (accessed).
+- 2025年IMO中国队勇夺世界第一…，新华网, news.cn, https://www.news.cn/tech/20250721/8f57436e8d854094ba67e931a29cd012/c.html (2025-07-21) — lists six China team members for 2025 without indicating any female or middle-school status.
+- 历届IMO（26-59届）中国队成绩一览 (community compilation; not authoritative), 360doc.com, http://www.360doc.com/content/22/0224/13/57272541_1018823205.shtml (2022-02-24).",False,"The model answer denies any verifiable recent female middle-school Chinese IMO representative and says the case cannot be identified, which contradicts the gold answer naming Binwei Yan. Therefore the model's response does not match the gold answer.",75.839
+108,How many movies with an estimated net budget of $350 million or more were not the highest-grossing film of their release year?,6,"Short answer: At least 1; likely 3 depending on which budget estimates you accept.
+
+Reasoning: Wikipedia’s “List of most expensive films” (net production budgets) clearly lists Star Wars: The Rise of Skywalker at about $416 million; it was not the worldwide top-grosser of 2019 (that was Avengers: Endgame), so it counts as one. The same Wikipedia page also indicates very high budgets for Avengers: Age of Ultron and Pirates of the Caribbean: On Stranger Tides in many reports, which would put them at $350M+; neither led their release years worldwide (2015’s leader was Star Wars: The Force Awakens; 2011’s was Harry Potter and the Deathly Hallows – Part 2). However, because the provided docs don’t explicitly confirm that those two titles meet the ≥$350M threshold under Wikipedia’s net-budget methodology, the defensible minimum from the supplied sources is 1, with a likely total of 3 if those two budgets qualify. Annual leaders are verified on Wikipedia’s highest‑grossing films by year list.
+
+Citations:
+- List of most expensive films, Wikipedia, https://en.wikipedia.org/wiki/List_of_most_expensive_films (published 2025-08-02)
+- List of highest-grossing films, Wikipedia, https://en.wikipedia.org/wiki/List_of_highest-grossing_films (published 2025-09-10)",False,"The model's answer (saying 'at least 1; likely 3') does not match the gold answer of 6. The model hedges and provides a lower, ambiguous count rather than the definitive value given in the gold answer.",74.564
